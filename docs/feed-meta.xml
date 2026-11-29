@@ -750,7 +750,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Boardshorts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Bermudas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1558209448</g:id>
@@ -772,14 +772,14 @@
       <g:product_type>Shop &gt; Bermudas &gt; Boardshorts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Bermudas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1558209473</g:id>
       <g:title>Boardshorts Liso Classic Preto (40 / Preto)</g:title>
       <g:description>Ref.: 11114001-PPP LINHA CLASSICS Produtos clássicos e contemporâneos. São peças minimalistas onde exploramos apenas o logo como assinaturas. Disponíveis em mais opções de cores; são produtos coringas na coleção.. Especificações do produto: · Tecnologia 4 way stretch. · Bolso traseiro rebatido com velcro. · Ajustadores para fechamento em cadarço com ponteira emborrachada. · Logo emborrachado na barra frontal. Composição: 93% poliéster, 7% elastano.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>349.00 BRL</g:price>
       <g:sale_price>160.90 BRL</g:sale_price>
@@ -794,7 +794,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Boardshorts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Bermudas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1558209504</g:id>
@@ -816,7 +816,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Boardshorts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Bermudas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1558209523</g:id>
@@ -838,7 +838,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Boardshorts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Bermudas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1558209537</g:id>
@@ -860,7 +860,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Boardshorts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Bermudas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1558209550</g:id>
@@ -882,7 +882,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Boardshorts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Bermudas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1563587190</g:id>
@@ -2297,7 +2297,7 @@
       <g:title>Jaqueta Espada Mcd Branco (M / Branco White)</g:title>
       <g:description>Ref.: 12519601-BBB Jaqueta pesada MCD, feita com material resistente e forrada por dentro, materiais em ribana e etiquetas personalizadas, combo perfeito para quem vive o corre na rua, no skate ou no estilo, aquela jaqueta que esquenta sem perder o visual, bruta no frio, leve na atitude. Especificações do produto: · Modelagem padrão. · Forro capuz estampado. · Ilhós personalizado MCD. · Elástico ajustador no capuz. · Jaqueta personalizada logo em relevo. · Etiqueta pipa emborrachada localizada no peito lateral. · Zíper embutido + botões à vista. · Etiqueta traseira retangular localizada acima da barra. · Capuz removível. · Tag personalizado MCD. Composição: 100% Poliéster.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>999.00 BRL</g:price>
       <g:sale_price>388.90 BRL</g:sale_price>
@@ -2385,7 +2385,7 @@
       <g:title>Jaqueta Espada Mcd Preto (M / Preto)</g:title>
       <g:description>Ref.: 12519601-PPP Jaqueta pesada MCD, feita com material resistente e forrada por dentro, materiais em ribana e etiquetas personalizadas, combo perfeito para quem vive o corre na rua, no skate ou no estilo, aquela jaqueta que esquenta sem perder o visual, bruta no frio, leve na atitude. Especificações do produto: · Modelagem padrão. · Forro capuz estampado. · Ilhós personalizado MCD. · Elástico ajustador no capuz. · Jaqueta personalizada logo em relevo. · Etiqueta pipa emborrachada localizada no peito lateral. · Zíper embutido + botões à vista. · Etiqueta traseira retangular localizada acima da barra. · Capuz removível. · Tag personalizado MCD. Composição: 100% Poliéster.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>999.00 BRL</g:price>
       <g:sale_price>398.90 BRL</g:sale_price>
@@ -3419,7 +3419,7 @@
       <g:title>T-Shirt Box Fit Cut Golden Era Preto (P / Preto)</g:title>
       <g:description>Ref.: 12612609-PPP · Linha Golden era. Especificações do produto: · Modelagem box fit. · Estampa frontal MCD golden era. · Reforço de gola. · Etiqueta bordado core is about + caveira acima da barra costas. · Estampa more core division nas costas. · Acompanha caixa personalizada golden era. · Tag personalizado MCD. Composição: 100% algodão. Malha 225g. WINTER 26 [ TEMPUS | GOLDEN ERA MCD. Para a MCD o tempo sempre foi ouro. Depois da Golden Core chega a Golden Era, uma reinterpretação dentro da coleção Tempus que foi inspirada na era do Renascentismo X o cenário contemporâneo.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>319.00 BRL</g:price>
       <g:sale_price>119.90 BRL</g:sale_price>
@@ -4673,7 +4673,7 @@
       <g:title>Moletom Canguru Fechado Poseidon Cinza Stone (G / Cinza Stone)</g:title>
       <g:description>Ref.: 12413612-CZS Especificações do produto: · Modelagem canguru. · Etiqueta More Core frontal. · Capuz forrado. · Etiqueta MCD no capuz. · Cadarço ajustador. · Bolso canguru. · Estampa grande localizada nas costas. · Tag personalizada MCD. Composição: 50% algodão, 50% poliéster.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>49</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>48</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>399.00 BRL</g:price>
       <g:sale_price>158.90 BRL</g:sale_price>
@@ -5487,7 +5487,7 @@
       <g:title>Slide Function Mcd Preto (38/39 / Preto)</g:title>
       <g:description>Ref.: 126110610-PPP Especificações do produto: · Chinelo Slide. · Solado Anatômico. · Etiqueta emborrachada alto relevo. · Tampografia espada MCD. · Fechamento em velcro. Composição: Solado de borracha com tira PVC.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>8</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>379.00 BRL</g:price>
       <g:sale_price>196.90 BRL</g:sale_price>
@@ -6345,7 +6345,7 @@
       <g:title>Comfort Lazy Branco (M / Branco)</g:title>
       <g:description>Ref.: 12626015-BBB Especificações do produto: · Linha Branca. · Modelagem short elástico. · Cadarço liso para ajuste. · Etiqueta More Core vertical embutida na lateral do bolso traseiro. · Bolso traseiro. · Cós com elástico. · Bolsos faca nas laterais. · Tag personalizado MCD Linha Branca. Composição: 55% Poliéster 45% Elastomultiéster. Summer 25_26 / Linha Branca</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>349.00 BRL</g:price>
       <g:sale_price>176.90 BRL</g:sale_price>
@@ -6367,7 +6367,7 @@
       <g:title>Comfort Lazy Branco (G / Branco)</g:title>
       <g:description>Ref.: 12626015-BBB Especificações do produto: · Linha Branca. · Modelagem short elástico. · Cadarço liso para ajuste. · Etiqueta More Core vertical embutida na lateral do bolso traseiro. · Bolso traseiro. · Cós com elástico. · Bolsos faca nas laterais. · Tag personalizado MCD Linha Branca. Composição: 55% Poliéster 45% Elastomultiéster. Summer 25_26 / Linha Branca</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>24</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>23</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>349.00 BRL</g:price>
       <g:sale_price>176.90 BRL</g:sale_price>
@@ -6389,7 +6389,7 @@
       <g:title>Comfort Lazy Branco (GG / Branco)</g:title>
       <g:description>Ref.: 12626015-BBB Especificações do produto: · Linha Branca. · Modelagem short elástico. · Cadarço liso para ajuste. · Etiqueta More Core vertical embutida na lateral do bolso traseiro. · Bolso traseiro. · Cós com elástico. · Bolsos faca nas laterais. · Tag personalizado MCD Linha Branca. Composição: 55% Poliéster 45% Elastomultiéster. Summer 25_26 / Linha Branca</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>18</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>17</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>349.00 BRL</g:price>
       <g:sale_price>176.90 BRL</g:sale_price>
@@ -7005,7 +7005,7 @@
       <g:title>Calça Sarja Loose Carpenter Verde Militar (40 / Verde Militar)</g:title>
       <g:description>Ref.: 12514607-VMT Especificações do produto: · Modelagem steady. · Botão flexível + passantes. · Bolso relógio + rebite chupeta. · Bolso rebatido + rebite caveira. · Bolsos traseiros. · Zíper de metal 18 cm niquelado. · Viés de acabamento interno. · Etiqueta retangular centralizada na costura lateral. · Tag personalizado MCD. Composição: 98% Algodão. 2% Elastano.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>479.00 BRL</g:price>
       <g:sale_price>150.90 BRL</g:sale_price>
@@ -7027,7 +7027,7 @@
       <g:title>Calça Sarja Loose Carpenter Verde Militar (42 / Verde Militar)</g:title>
       <g:description>Ref.: 12514607-VMT Especificações do produto: · Modelagem steady. · Botão flexível + passantes. · Bolso relógio + rebite chupeta. · Bolso rebatido + rebite caveira. · Bolsos traseiros. · Zíper de metal 18 cm niquelado. · Viés de acabamento interno. · Etiqueta retangular centralizada na costura lateral. · Tag personalizado MCD. Composição: 98% Algodão. 2% Elastano.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>20</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>19</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>479.00 BRL</g:price>
       <g:sale_price>150.90 BRL</g:sale_price>
@@ -9821,7 +9821,7 @@
       <g:title>Calça Moletom Classic Verde Camo (G / Verde Camo)</g:title>
       <g:description>Ref.: 11114901-VVM LINHA CLASSICS Produtos clássicos e contemporâneos. São peças minimalistas onde exploramos apenas o logo como assinaturas. Disponíveis em mais opções de cores; são produtos coringas na coleção. Especificações do produto: · Moletom sem felpa. · Barra em elástico. · Fechamento em elástico com cadarço ajustador. Composição: 50% algodão, 50% poliéster.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>25</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>23</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>379.00 BRL</g:price>
       <g:sale_price>143.90 BRL</g:sale_price>
@@ -10480,8 +10480,8 @@
       <g:id>1563855376</g:id>
       <g:title>T-Shirt Box Fit Cut Anjo Preto (P / Preto)</g:title>
       <g:description>Ref.: 12612608-PPP · Linha Golden era. Especificações do produto: · Modelagem box fit. · Estampa frontal MCD golden era. · Reforço de gola. · Etiqueta bordado core is about + caveira acima da barra costas. · Estampa espada MCD abaixo da gola costas. · Acompanha caixa personalizada golden era. · Tag personalizado MCD. Composição: 100% algodão. WINTER 26 [ TEMPUS | GOLDEN ERA MCD. Para a MCD o tempo sempre foi ouro. Depois da Golden Core chega a Golden Era, uma reinterpretação dentro da coleção Tempus que foi inspirada na era do Renascentismo X o cenário contemporâneo.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>319.00 BRL</g:price>
       <g:sale_price>65.00 BRL</g:sale_price>
@@ -10635,7 +10635,7 @@
       <g:title>T-Shirt Especial Mj Ciclos Branco (GG / Branco)</g:title>
       <g:description>Ref.: 12612006-BBB Linha Camadas do tempo. Especificações do produto: Modelagem regular. · Estampa frontal MCD tempus. · Etiqueta pipa termocolante no peito lateral. · Etiqueta dupla MCD acima da barra frontal. · Reforço de gola. · Manga japonesa. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | CAMADAS DO TEMPO ] MCD. Uma leitura visual sobre como passado e presente se sobrepõem. Símbolos clássicos colidem, revelando que o tempo não é linear.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       <g:sale_price>105.90 BRL</g:sale_price>
@@ -10678,8 +10678,8 @@
       <g:id>1563856174</g:id>
       <g:title>T-Shirt Especial Mj Ciclos Preto (M / Preto)</g:title>
       <g:description>Ref.: 12612006-PPP Linha Camadas do tempo. Especificações do produto: Modelagem regular. · Estampa frontal MCD tempus. · Etiqueta pipa termocolante no peito lateral. · Etiqueta dupla MCD acima da barra frontal. · Reforço de gola. · Manga japonesa. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | CAMADAS DO TEMPO ] MCD. Uma leitura visual sobre como passado e presente se sobrepõem. Símbolos clássicos colidem, revelando que o tempo não é linear.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       <g:sale_price>111.90 BRL</g:sale_price>
@@ -10943,7 +10943,7 @@
       <g:title>Jaqueta Mcd Pipa Grafite (M / Grafite Dark Grey/ Graf)</g:title>
       <g:description>Ref.: 12619601-GRT Especificações do produto: · Modelagem padrão. · Forro capuz estampado. · Ilhós personalizado MCD. · Elástico ajustador no capuz. · Jaqueta personalizada quadrada na barra costas. · Zíper embutido + botões à vista. · Etiqueta MCD localizada no peito lateral. · Zíper embutido no peito latera. · Forro personalizado MCD. · Tag personalizado MCD. Composição: 100% poliéster Jaqueta pesada MCD, feita com material resistente e forrada por dentro, materiais em ribana e etiquetas personalizadas, combo perfeito para quem vive o corre na rua, no skate ou no estilo, aquela jaqueta que esquenta sem perder o visual, bruta no frio, leve na atitude.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>22</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>19</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>799.00 BRL</g:price>
       <g:sale_price>318.90 BRL</g:sale_price>
@@ -12307,7 +12307,7 @@
       <g:title>Camisa Comfort Caligraffiti Preto (GG / Preto)</g:title>
       <g:description>Ref.: 12614802-PPP Linha Atemporal. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD. Especificações do produto: · Modelagem comfort fit. · Estampa full print MCD. · Etiqueta triângulo MCD na pala. · Etiqueta MCD clips na manga. · Reforço de gola. · Botões abaixo da gola. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | ATEMPORAL ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>519.00 BRL</g:price>
       <g:sale_price>217.90 BRL</g:sale_price>
@@ -12900,8 +12900,8 @@
       <g:id>1563893387</g:id>
       <g:title>Moletom Canguru Aberto Mcd Creme Arcanjo (P / Creme Arcanjo)</g:title>
       <g:description>Ref.: 12613503-CRA Linha Atemporal. Especificações do produto: · Modelagem Canguru aberto regular. · Silk relevo MCD no peito lateral. · Etiqueta vertical more core na lateral. · Abertura em zíper com ponteira personalizada. · Bolso canguru. · Capuz com ajustador em cadarço. · Capuz forrado · Punho e barra em ribana. · Reforço de gola. · Etiqueta MCD no cap. · Tag personalizado MCD. Composição: 67% Algodão 33% Poliéster. WINTER 26 [ TEMPUS | ATEMPORAL ] MCD. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>599.00 BRL</g:price>
       <g:sale_price>230.90 BRL</g:sale_price>
@@ -13099,7 +13099,7 @@
       <g:title>Jaqueta Forrada More Core Marrom Ruina (M / Marrom Ruina)</g:title>
       <g:description>Ref.: 12319607-MRU Especificações do produto: · Jaqueta importada forrada. · Punho de retilínea interna e fechamento com velcro. · Capuz removível. · Zíper invertido com acabamento resinado. · Ajustadores e ilhós personalizados. · Forro capuz personalizado espada. · Estampa more core nas mangas. · Bolso interno. · Etiqueta na barra. Composição: 100% poliéster MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design voltados para o lado institucional da marca. Uma locomotiva que carrega sempre toda a coleção, temas e linhas. MORE CORE DIVISION.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>24</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>23</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>999.00 BRL</g:price>
       <g:sale_price>359.90 BRL</g:sale_price>
@@ -13121,7 +13121,7 @@
       <g:title>Jaqueta Forrada More Core Marrom Ruina (G / Marrom Ruina)</g:title>
       <g:description>Ref.: 12319607-MRU Especificações do produto: · Jaqueta importada forrada. · Punho de retilínea interna e fechamento com velcro. · Capuz removível. · Zíper invertido com acabamento resinado. · Ajustadores e ilhós personalizados. · Forro capuz personalizado espada. · Estampa more core nas mangas. · Bolso interno. · Etiqueta na barra. Composição: 100% poliéster MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design voltados para o lado institucional da marca. Uma locomotiva que carrega sempre toda a coleção, temas e linhas. MORE CORE DIVISION.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>9</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>999.00 BRL</g:price>
       <g:sale_price>359.90 BRL</g:sale_price>
@@ -14177,7 +14177,7 @@
       <g:title>T-Shirt Box-Fit Espada Areia Catedral (P / Areia Catedral)</g:title>
       <g:description>Ref.: 12522606-ARC Especificações do produto: · Linha Especial Logomania. · Modelagem box fit. · Estampa plastisol prensado + relevo. · Reforço da gola. · Etiqueta more core horizontal bordada na barra costas. Composição: 100% algodão SUMMER 24/25 [ TROPICAL GOTH | LOGOMANIA ] MCD. A linha Logomania traz MCD em primeiro plano, com uma coleção que celebra todas as versões do logotipo, com tipografias e designs que reforçam a essência e a identidade da marca.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>249.00 BRL</g:price>
       <g:sale_price>143.90 BRL</g:sale_price>
@@ -14199,7 +14199,7 @@
       <g:title>T-Shirt Box-Fit Espada Areia Catedral (M / Areia Catedral)</g:title>
       <g:description>Ref.: 12522606-ARC Especificações do produto: · Linha Especial Logomania. · Modelagem box fit. · Estampa plastisol prensado + relevo. · Reforço da gola. · Etiqueta more core horizontal bordada na barra costas. Composição: 100% algodão SUMMER 24/25 [ TROPICAL GOTH | LOGOMANIA ] MCD. A linha Logomania traz MCD em primeiro plano, com uma coleção que celebra todas as versões do logotipo, com tipografias e designs que reforçam a essência e a identidade da marca.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>249.00 BRL</g:price>
       <g:sale_price>143.90 BRL</g:sale_price>
@@ -15871,7 +15871,7 @@
       <g:title>T-Shirt Regular Classic Pipa Preto (P / Preto)</g:title>
       <g:description>Ref.: 11112803-PPP LINHA CLASSICS Produtos clássicos e contemporâneos. São peças minimalistas onde exploramos apenas o logo como assinaturas. Disponíveis em mais opções de cores; são produtos coringas na coleção.. Especificações do produto: · Modelagem Regular. · Meia malha penteada. · Silk espada no peito. Composição: 100% algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>139.00 BRL</g:price>
       
@@ -17587,7 +17587,7 @@
       <g:title>T-Shirt Regular Mcd Vendaval Branco (G / Branco)</g:title>
       <g:description>Ref.: 12522846-BBB Essa carteira você vai querer levar pra qualquer lado, mesmo sem um p#to no bolso. Irreverente, com um full print de arame farpado, em preto e branco e aquele logo Saturno …LOST estilizado a laser, que faz dela um acessório único. Especificações do produto: · Tamanho único. · Tecido Poliéster. Composição: 100% Poliéster Especificações do produto: · Linha Rockaway beach. · Modelagem regular. · Estampa frontal Silk zero toque. · Estampa Técnica especial muda de cor no sol. · Etiqueta bandeira embutida na lateral. · Reforço de gola. · Malha 30/1. · Tag personalizado MCD. Composição: 100% algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>189.00 BRL</g:price>
       <g:sale_price>74.90 BRL</g:sale_price>
@@ -18357,7 +18357,7 @@
       <g:title>Camiseta Mcd Monumentos Branco (G / Branco)</g:title>
       <g:description>Ref.: 12622829-BBB Especificações do produto: · Linha Monumentos. · Modelagem regular. · Estampa MC-D frontal. · Etiqueta bandeira embutida na lateral. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 25/26 [ COLAPSO | MONUMENTOS ] MCD. A Linha Monumentos traz locais turísticos de conhecimento mundial devastados no pós-apocalipse.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>179.00 BRL</g:price>
       <g:sale_price>78.00 BRL</g:sale_price>
@@ -18862,8 +18862,8 @@
       <g:id>1563972141</g:id>
       <g:title>T-Shirt Oversized Caveira Arame Preto (G1 / Preto)</g:title>
       <g:description>Ref.: 12622835X-PPP LINHA FÚRIA A Linha Fúria traz a percepção de uma civilização que sobreviveria a uma devastação e tenta se reestruturar em novas adversidades. Especificações do produto: · Modelagem Regular. · Estampa logo no peito lateral. · Estampa caveira grande nas costas. · Etiqueta bandeira vertical embutida na lateral. · Tag personalizado MCD. · Reforço de gola. Composição: 100% algodão. SUMMER 25/26 [ COLAPSO | FÚRIA ] MCD.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>219.00 BRL</g:price>
       <g:sale_price>65.00 BRL</g:sale_price>
@@ -18878,7 +18878,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1563972146</g:id>
@@ -18900,7 +18900,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1563972157</g:id>
@@ -18922,7 +18922,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1563972162</g:id>
@@ -18944,7 +18944,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1563972239</g:id>
@@ -19984,8 +19984,8 @@
       <g:id>1563979348</g:id>
       <g:title>T-Shirt Regular Body Tattoo Varejo Preto (GG / Preto)</g:title>
       <g:description>Ref.: 12623021V-PPP Especificações do produto: · Linha MCD 30 Anos. · Modelagem regular. · Estampa Body Tattoo no centro frontal. · Reforço de gola. · Etiqueta bordada MCD 30 Anos aplicada acima da barra costas. · Contém lata personalizada Body and Tattoo MCD. · Tag personalizada. Composição: 100% Algodão.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>249.00 BRL</g:price>
       <g:sale_price>127.90 BRL</g:sale_price>
@@ -20051,7 +20051,7 @@
       <g:title>T-Shirt Box Fit Assassins Back Branco (G / Branco)</g:title>
       <g:description>Ref.: 12522619-BBB Especificações do produto: · Collab Especial MCD X Assassins Creed.. · Modelagem Boxfit. · Estampa localizada no peito. · Estampa deslocada nas costas. · Reforço da gola. · Tag exclusiva com selo holográfico que garante a originalidade do produto. Composição: 100% algodão. Malha 26.1 180g. Acompanha caixa exclusiva da linha.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>10</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>249.00 BRL</g:price>
       <g:sale_price>80.00 BRL</g:sale_price>
@@ -22317,7 +22317,7 @@
       <g:title>T-Shirt Especial Pipa Varejo Ocre (P / Ocre)</g:title>
       <g:description>Ref.: 12622029V-OCR Especificações do produto: · Modelagem regular. · Etiqueta PU pipa espada no peito lateral. · Reforço de gola. · Etiqueta Core is About + Caveira abaixo da gola. · Tag personalizada MCD. Composição: 50% Poliéster 50% Algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>359.00 BRL</g:price>
       <g:sale_price>147.90 BRL</g:sale_price>
@@ -26475,7 +26475,7 @@
       <g:title>Short Elastico Pespontado Preto (G / Preto)</g:title>
       <g:description>Ref.: 12626002-PPP Especificações do produto: · Modelagem shorts elástico. · Etiqueta frontal More Core aplicada no bolso. · Bolsos laterais. · Cordão ajustador. · Cós com elástico. · Etiqueta MCD aplicada perto do Bolso frontal. · Ajustador elástico nas laterais. · Tag personalizado MCD. Composição: 100% Poliamida. SUMMER 25/26 [ COLAPSO | ATEMPORAL ] MCD. Linha que não é afetada ao passar do tempo, sempre se mantendo atual.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>21</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>20</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>389.00 BRL</g:price>
       <g:sale_price>189.90 BRL</g:sale_price>
@@ -26497,7 +26497,7 @@
       <g:title>Short Elastico Pespontado Preto (GG / Preto)</g:title>
       <g:description>Ref.: 12626002-PPP Especificações do produto: · Modelagem shorts elástico. · Etiqueta frontal More Core aplicada no bolso. · Bolsos laterais. · Cordão ajustador. · Cós com elástico. · Etiqueta MCD aplicada perto do Bolso frontal. · Ajustador elástico nas laterais. · Tag personalizado MCD. Composição: 100% Poliamida. SUMMER 25/26 [ COLAPSO | ATEMPORAL ] MCD. Linha que não é afetada ao passar do tempo, sempre se mantendo atual.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>389.00 BRL</g:price>
       <g:sale_price>189.90 BRL</g:sale_price>
@@ -30720,8 +30720,8 @@
       <g:id>1564070750</g:id>
       <g:title>T-Shirt Especial Tricot Varejo Marinho (P / Marinho)</g:title>
       <g:description>Ref.: 12622028V-MR1 Especificações do produto: · Modelagem regular. · Etiqueta PU pipa espada no peito. · Reforço de gola. · Etiqueta Core is About + Caveira abaixo da gola. · Tag personalizada MCD. Composição: 50% Poliéster 50% Algodão. Tricot lina.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>349.00 BRL</g:price>
       <g:sale_price>150.90 BRL</g:sale_price>
@@ -30824,14 +30824,14 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564070838</g:id>
       <g:title>Moletom Careca Leve Skull Ocre Barbaro (M / Ocre Barbaro)</g:title>
       <g:description>Ref.: 12513202-OCB Especificações do produto: · Linha Logomania. · Modelagem regular. · Estampa frontal em plastisol prensado + relevo na caveira. · Reforço de gola. · Punho e barra em ribana. · Etiqueta MCD aplicada acima da barra costas. · Tag personalizado MCD. Composição: 50% Poliéster. 50% Algodão. WINTER 25 [ APOCALYPSE | LOGOMANIA ] MCD. MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design voltados para o lado institucional da marca.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>359.00 BRL</g:price>
       <g:sale_price>143.90 BRL</g:sale_price>
@@ -30846,7 +30846,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564070839</g:id>
@@ -30868,7 +30868,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564070842</g:id>
@@ -30890,7 +30890,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564070884</g:id>
@@ -34021,7 +34021,7 @@
       <g:title>Short Elastico Mcd Preto (M / Preto)</g:title>
       <g:description>Ref.: 12626003-PPP Especificações do produto: · Linha Atemporal. · Modelagem short elástico. · Bolsos laterais. · Bolso zíper metal traseiro. · Cós com elástico personalizado MCD. · Etiqueta More Core Division aplicada acima do bolso traseiro. · Tag personalizado MCD. Composição: 95% Poliéster 5% Elastano. SUMMER 25/26 [ COLAPSO | ATEMPORAL ] MCD. Linha que não é afetada ao passar do tempo, sempre se mantendo atual.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>369.00 BRL</g:price>
       <g:sale_price>173.90 BRL</g:sale_price>
@@ -34526,8 +34526,8 @@
       <g:id>1564092583</g:id>
       <g:title>T-Shirt Regular M/C Mcd Camurça Preto (P / Preto)</g:title>
       <g:description>Ref.: 12612843-PPP Linha Atemporal. Especificações do produto: · Modelagem regular. · Estampa frontal camurça MCD . · Etiqueta bandeira embutida na lateral. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | ATEMPORAL ] MCD. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>139.00 BRL</g:price>
       <g:sale_price>64.90 BRL</g:sale_price>
@@ -34542,7 +34542,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564092586</g:id>
@@ -34564,7 +34564,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564092593</g:id>
@@ -34586,7 +34586,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564092595</g:id>
@@ -34608,7 +34608,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564093053</g:id>
@@ -35473,7 +35473,7 @@
       <g:title>Calça Denim Loose Indigo (38 / Indigo)</g:title>
       <g:description>Ref.: 12423909-III Modelagem Loose, caracterizada por cintura média, quadril extra solto e pernas largas, resultando em um caimento amplo. MCD MEX // LA TRADICÍON O México retratado através de sua cultura ancestral e comportamento atual. “La tradición” vem para relatar a história, tradições e costumes diversos do México. LINHA LUCHA LIBRE Entretenimento histórico e característico do México conhecido por suas máscaras, cartazes e performances. Especificações do produto: · Modelagem loose. · Jeans claro lavado. · índigo 10OZ. · Bolsos frontais e traseiros. · Fechamento em zíper e botão. · Cós com passante para cinto. · Etiqueta traseira MCD. Composição: 100% algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>399.00 BRL</g:price>
       <g:sale_price>225.90 BRL</g:sale_price>
@@ -36573,7 +36573,7 @@
       <g:title>Moletom Canguru Fechado Logo Branco (GG / Branco)</g:title>
       <g:description>Ref.: 12613615-BBB Linha Logomania. Especificações do produto: · Modelagem Canguru fechado. · Estampa espada MCD no centro. · Bolso canguru. · Capuz com ajustador em cadarço. · Capuz forrado · Punho e barra em ribana. · Reforço de gola. · Etiqueta MCD acima da barra costas. · Etiqueta MCD no capuz. · Tag personalizado MCD. Composição: 41% Algodão 59% Poliéster. WINTER 26 [ TEMPUS | LOGOMANIA ] MCD. MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design inspirados em momentos atuais.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>479.00 BRL</g:price>
       <g:sale_price>190.90 BRL</g:sale_price>
@@ -36858,8 +36858,8 @@
       <g:id>1564142843</g:id>
       <g:title>Moletom Canguru Fechado Core Creme Arcanjo (P / Creme Arcanjo)</g:title>
       <g:description>Ref.: 12513607-CRA Especificações do produto: · Linha Logomania. · Modelagem Regular. · Estampa frontal core silk zero toque. · Bolso canguru. · Punho e barra em ribana. · Etiqueta vertical MCD aplicada na barra costas. · Elástico rolete com ajustador de plástico. · Reforço de gola. · Ilhós more core. · Capuz forrado. · Tag personalizado MCD. Composição: 50% Algodão. 50% Poliéster. LINHA [ LOGOMANIA ] MCD. MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design voltados para o lado institucional da marca.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>499.00 BRL</g:price>
       <g:sale_price>175.90 BRL</g:sale_price>
@@ -36874,7 +36874,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564142858</g:id>
@@ -36896,7 +36896,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564142872</g:id>
@@ -36918,7 +36918,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564142891</g:id>
@@ -36940,7 +36940,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564143458</g:id>
@@ -37145,7 +37145,7 @@
       <g:title>T-Shirt Regular Aviamentação Assassins Preto (M / Preto)</g:title>
       <g:description>Ref.: 12523003-PPP Especificações do produto: · Collab Especial MCD X Assassins Creed.. · Modelagem regular. · Estampa localizada no peito com técnica que reage ao calor. · Tag exclusiva com selo holográfico que garante a originalidade do produto. Composição: 100% algodão. Meia malha penteada 30.1 Acompanha caixa exclusiva da linha.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>229.00 BRL</g:price>
       <g:sale_price>90.90 BRL</g:sale_price>
@@ -37475,7 +37475,7 @@
       <g:title>Caneca Mcd Preto (U / Preto)</g:title>
       <g:description>Ref.: 125110513-PPP Especificações do produto: · Linha Essentials. · Material cerâmica. · 380ml. · Tamanho: 11,5 X 7,5 cm. · Estampa MCD pipa.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>395</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>390</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>109.00 BRL</g:price>
       <g:sale_price>54.90 BRL</g:sale_price>
@@ -38245,7 +38245,7 @@
       <g:title>T-Shirt Regular Pipa Bordada Branco (P / Branco)</g:title>
       <g:description>Ref.: 12622853-BBB Especificações do produto: · Linha Branca. · Modelagem regular. · Bordado frontal espada localizado no peito lateral. · Reforço de gola. · Etiqueta More Core vertical embutida na lateral. · Tag personalizado MCD Linha Branca. Composição: 100% Algodão. Summer 25_26 / Linha Branca</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>159.00 BRL</g:price>
       <g:sale_price>62.90 BRL</g:sale_price>
@@ -38260,7 +38260,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564180076</g:id>
@@ -38282,14 +38282,14 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564180103</g:id>
       <g:title>T-Shirt Regular Pipa Bordada Branco (G / Branco)</g:title>
       <g:description>Ref.: 12622853-BBB Especificações do produto: · Linha Branca. · Modelagem regular. · Bordado frontal espada localizado no peito lateral. · Reforço de gola. · Etiqueta More Core vertical embutida na lateral. · Tag personalizado MCD Linha Branca. Composição: 100% Algodão. Summer 25_26 / Linha Branca</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>159.00 BRL</g:price>
       <g:sale_price>62.90 BRL</g:sale_price>
@@ -38304,7 +38304,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564180130</g:id>
@@ -38326,7 +38326,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564180620</g:id>
@@ -38641,7 +38641,7 @@
       <g:title>Mochila Mcd More Core Preto (U / Preto)</g:title>
       <g:description>Ref.: MCD0034-PPP Especificações do produto: · Etiqueta frontal MCD. · Bolso frontal + zíper e puxador de metal. · Fita personalizada no bolso frontal. · Alças reforçada + detalhe MCD. · Forro personalizado. · Compartimento Notebook até 15,6. · Bolsos laterais em tecido. · Tamanho A 43 x L 30 X P 14 CM I 18. · Peso 430g. · Litros: 18l. Composição: Poliéster acetinado.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>13</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>12</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>329.00 BRL</g:price>
       <g:sale_price>139.90 BRL</g:sale_price>
@@ -39873,7 +39873,7 @@
       <g:title>Short Cargo Lb Branco (P / Branco)</g:title>
       <g:description>Ref.: 12626013-BBB Especificações do produto: · Linha Branca. · Modelagem short. · Etiqueta frontal MCD localizada no bolso. · Cadarço personalizado More Core para ajuste. · Bolso traseiro. · Cós com elástico. · Bolsos frontais. · Tag personalizado MCD Linha Branca. Composição: 60% Poliéster 40% Elastomultiéster. Summer 25_26 / Linha Branca</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>389.00 BRL</g:price>
       <g:sale_price>182.90 BRL</g:sale_price>
@@ -42161,7 +42161,7 @@
       <g:title>Shorts Utility Classic Preto (G / Preto)</g:title>
       <g:description>Ref.: 11116001-PPP Especificações do produto: · Modelagem Utility. · Bolso faca nas laterais. · Forro no bolso. · Etiqueta pipa emborrachada na barra lateral. · Cós com elástico. · Bolso traseiro com botão . · Cordão ajustador . Composição: 100% Poliamida.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>35</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>34</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>299.00 BRL</g:price>
       <g:sale_price>224.90 BRL</g:sale_price>
@@ -43921,7 +43921,7 @@
       <g:title>T-Shirt Regular Caveira Vazada Branco (GG / Branco)</g:title>
       <g:description>Ref.: 12622813-BBB Especificações do produto: · Linha Fúria. · Modelagem regular. · Estampa camurça caveira vazada MCD. · Reforço de gola. · Estampa MCD aplicada na gola traseira. · Etiqueta bandeira vertical embutida na lateral. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 25/26 [ COLAPSO | FÚRIA ] MCD. A Linha Fúria traz a percepção de uma civilização que sobreviveria a uma devastação e tenta se reestruturar em novas adversidades.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>159.00 BRL</g:price>
       <g:sale_price>65.00 BRL</g:sale_price>
@@ -44295,7 +44295,7 @@
       <g:title>T-Shirt Oversized Furia Carro Preto (G1 / Preto)</g:title>
       <g:description>Ref.: 12622846X-PPP LINHA FÚRIA A Linha Fúria traz a percepção de uma civilização que sobreviveria a uma devastação e tenta se reestruturar em novas adversidades. Especificações do produto: · Modelagem Oversized. · Estampa frontal more core no peito lateral. · Estampa carro mcd localizada nas costas. · Etiqueta more core bandeira vertical embutida na lateral. · Tag personalizado MCD. · Reforço de gola. Composição: 100% algodão. SUMMER 25/26 [ COLAPSO | FÚRIA ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       <g:sale_price>65.00 BRL</g:sale_price>
@@ -46538,8 +46538,8 @@
       <g:id>1564365655</g:id>
       <g:title>Tricot Arabesco Preto (P / Preto)</g:title>
       <g:description>Ref.: 12613101-PPP Linha Atemporal. Especificações do produto: · Modelagem Suéter. · Estampa full print arabescos. · Etiqueta decor aplicada acima da barra frontal. · Punho e barra em ribana. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Acrílico. WINTER 26 [ TEMPUS | ATEMPORAL ] MCD. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>599.00 BRL</g:price>
       <g:sale_price>285.90 BRL</g:sale_price>
@@ -46554,7 +46554,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Tricot</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564365681</g:id>
@@ -46576,7 +46576,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Tricot</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564365698</g:id>
@@ -46598,7 +46598,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Tricot</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564365709</g:id>
@@ -46620,7 +46620,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Tricot</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564368303</g:id>
@@ -46824,8 +46824,8 @@
       <g:id>1564370490</g:id>
       <g:title>T-Shirt Box Fit Caligrafiti Outline Vrj Marrom Ruina (M / Marrom Ruina)</g:title>
       <g:description>Ref.: 12622621V-MRU Especificações do produto: · Linha Caligraffiti. · Modelagem box fit. · Estampa frontal More Core no centro. · Reforço de gola. · Etiqueta MCD Core is About + Caveira acima da barra frontal. · Estampa More Core Division localizada nas costas. · Tag personalizado MCD. Composição: 100% Algodão.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>279.01 BRL</g:price>
       <g:sale_price>108.90 BRL</g:sale_price>
@@ -46847,7 +46847,7 @@
       <g:title>T-Shirt Box Fit Caligrafiti Outline Vrj Marrom Ruina (G / Marrom Ruina)</g:title>
       <g:description>Ref.: 12622621V-MRU Especificações do produto: · Linha Caligraffiti. · Modelagem box fit. · Estampa frontal More Core no centro. · Reforço de gola. · Etiqueta MCD Core is About + Caveira acima da barra frontal. · Estampa More Core Division localizada nas costas. · Tag personalizado MCD. Composição: 100% Algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>279.01 BRL</g:price>
       <g:sale_price>108.90 BRL</g:sale_price>
@@ -47038,7 +47038,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Jaquetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564394680</g:id>
@@ -47060,14 +47060,14 @@
       <g:product_type>Shop &gt; Blusas &gt; Jaquetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564394706</g:id>
       <g:title>Casaco Rosas Preto (G / Preto)</g:title>
       <g:description>Ref.: 12628202-PPP Especificações do produto: · Linha Rosas. · Modelagem College. · Patch de feltro MCD espada aplicado no peito. · Reforço de gola. · Etiqueta bordado “Core is About” + caveira aplicada acima da barra costas. · Bolsos laterais embutidos. · Barra com elástico. · Bolso forrado. · Zíper de nylon + revel interno de acabamento. · Estampa rosas localizada nas mangas sublimadas. · Tag personalizado MCD. Composição: 60% Poliéster 40% Elastomultiéster. Forro: 100% Poliéster. Summer 25_26 / Conjuntos Rosas</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>599.00 BRL</g:price>
       <g:sale_price>339.90 BRL</g:sale_price>
@@ -47082,7 +47082,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Jaquetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564394741</g:id>
@@ -47104,7 +47104,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Jaquetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564397231</g:id>
@@ -47133,7 +47133,7 @@
       <g:title>Short Elastico Concreto Verde Alvorada (P / Verde Alvorada)</g:title>
       <g:description>Ref.: 12626004-VDD Especificações do produto: · Linha Atemporal. · Modelagem shorts elástico. · Etiqueta frontal More Core aplicada no bolso. · Bolsos laterais. · Cordão ajustador. · Cós com elástico. · Tag personalizado Lost. Composição: 88% Poliamida 12% Elastano. SUMMER 25/26 [ COLAPSO | ATEMPORAL ] MCD. Linha que não é afetada ao passar do tempo, sempre se mantendo atual.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>17</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>16</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>389.00 BRL</g:price>
       <g:sale_price>184.90 BRL</g:sale_price>
@@ -47500,7 +47500,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; Polo</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Polos</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564431110</g:id>
@@ -47522,14 +47522,14 @@
       <g:product_type>Shop &gt; Camisetas &gt; Polo</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Polos</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564431148</g:id>
       <g:title>Polo M/C Caligraffiti Marrom Era (G / Marrom Era)</g:title>
       <g:description>Ref.: 12612407-MRE Linha Atemporal. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD. Especificações do produto: · Modelagem Polo regular. · Bordado MCD. · Reforço de gola. · Botões abaixo da gola. · Tag personalizado MCD. Composição: 85% viscose 15% Poliamida. WINTER 26 [ TEMPUS | ATEMPORAL ] MCD.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>289.00 BRL</g:price>
       <g:sale_price>134.90 BRL</g:sale_price>
@@ -47544,7 +47544,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; Polo</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Polos</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564431186</g:id>
@@ -47566,7 +47566,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; Polo</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Polos</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564435839</g:id>
@@ -47595,7 +47595,7 @@
       <g:title>Polo M/C Caligraffiti Preto (M / Preto)</g:title>
       <g:description>Ref.: 12612407-PPP Linha Atemporal. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD. Especificações do produto: · Modelagem Polo regular. · Bordado MCD. · Reforço de gola. · Botões abaixo da gola. · Tag personalizado MCD. Composição: 85% viscose 15% Poliamida. WINTER 26 [ TEMPUS | ATEMPORAL ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>289.00 BRL</g:price>
       <g:sale_price>108.90 BRL</g:sale_price>
@@ -47617,7 +47617,7 @@
       <g:title>Polo M/C Caligraffiti Preto (G / Preto)</g:title>
       <g:description>Ref.: 12612407-PPP Linha Atemporal. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD. Especificações do produto: · Modelagem Polo regular. · Bordado MCD. · Reforço de gola. · Botões abaixo da gola. · Tag personalizado MCD. Composição: 85% viscose 15% Poliamida. WINTER 26 [ TEMPUS | ATEMPORAL ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>289.00 BRL</g:price>
       <g:sale_price>108.90 BRL</g:sale_price>
@@ -47639,7 +47639,7 @@
       <g:title>Polo M/C Caligraffiti Preto (GG / Preto)</g:title>
       <g:description>Ref.: 12612407-PPP Linha Atemporal. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD. Especificações do produto: · Modelagem Polo regular. · Bordado MCD. · Reforço de gola. · Botões abaixo da gola. · Tag personalizado MCD. Composição: 85% viscose 15% Poliamida. WINTER 26 [ TEMPUS | ATEMPORAL ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>289.00 BRL</g:price>
       <g:sale_price>108.90 BRL</g:sale_price>
@@ -48343,7 +48343,7 @@
       <g:title>T-Shirt Oversized Cristo Marrom Ruina (G1 / Marrom Ruina)</g:title>
       <g:description>Ref.: 12622828X-MRU Especificações do produto: · Linha Monumentos. · Modelagem oversized. · Estampa frontal Cristo MCD. · Etiqueta bandeira More Core embutida na vertical. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 25/26 [ COLAPSO | MONUMENTOS ] MCD. A Linha Monumentos traz locais turísticos de conhecimento mundial devastados no pós-apocalipse.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>11</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>10</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>219.00 BRL</g:price>
       <g:sale_price>65.00 BRL</g:sale_price>
@@ -49245,7 +49245,7 @@
       <g:title>T-Shirt Arcanjo Uriel Branco (GG / Branco)</g:title>
       <g:description>Ref.: 12612619-BBB Linha Arcanjos. Especificações do produto: Modelagem Box fit. · Estampa frontal arcanjo uriel+espada peito lateral. · Estampa alta ordem nas costas. · Estampa próxima da barra. · Etiqueta dupla MCD acima da barra frontal. · Estampa interna com descrição especial do Arcanjo. · Estampa na manga. · Reforço de gola. . Tag personalizado MCD. Composição: 100% Algodão Malha 225G. WINTER 26 [ TEMPUS | ARCANJOS ] MCD. ARCANJO URIEL Significa “Deus é minha luz” ou “chama de Deus.” Guardião da sabedoria e do conhecimento, carrega o símbolo da luz e da chama.Sua missão é direcionar o caminho em meio às incertezas.Ilumina a mente humana e oferece clareza, compreensão e sabedoria.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>269.00 BRL</g:price>
       <g:sale_price>119.90 BRL</g:sale_price>
@@ -49289,7 +49289,7 @@
       <g:title>T-Shirt Arcanjo Uriel Preto (M / Preto)</g:title>
       <g:description>Ref.: 12612619-PPP Linha Arcanjos. Especificações do produto: Modelagem Box fit. · Estampa frontal arcanjo uriel+espada peito lateral. · Estampa alta ordem nas costas. · Estampa próxima da barra. · Etiqueta dupla MCD acima da barra frontal. · Estampa interna com descrição especial do Arcanjo. · Estampa na manga. · Reforço de gola. . Tag personalizado MCD. Composição: 100% Algodão Malha 225G. WINTER 26 [ TEMPUS | ARCANJOS ] MCD. ARCANJO URIEL Significa “Deus é minha luz” ou “chama de Deus.” Guardião da sabedoria e do conhecimento, carrega o símbolo da luz e da chama.Sua missão é direcionar o caminho em meio às incertezas.Ilumina a mente humana e oferece clareza, compreensão e sabedoria.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>269.00 BRL</g:price>
       <g:sale_price>119.90 BRL</g:sale_price>
@@ -50565,7 +50565,7 @@
       <g:title>Walk Jorts Alfaiataria Bege Poeira (46 / Bege Poeira)</g:title>
       <g:description>Ref.: 12624203-BGP LINHA JORTS Especificações do produto: · Modelagem Chino jorts. · Bolso faca rebatido. · Bolsos traseiro. · Rebite caveira aplicada no bolso. · Passantes + Botão more core division. · Zíper de metal médio. · Tag personalizado MCD . · Etiqueta MCD. Composição: 100% algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>459.00 BRL</g:price>
       <g:sale_price>225.90 BRL</g:sale_price>
@@ -50653,7 +50653,7 @@
       <g:title>T-Shirt Arcanjo Gabriel Branco (G / Branco)</g:title>
       <g:description>Ref.: 12612017-BBB Linha Arcanjos. Especificações do produto: Modelagem regular. · Estampa frontal arcanjo Gabriel. · Estampa alta ordem nas costas. · Etiqueta dupla MCD acima da barra frontal. · Estampa deslocada na lateral. · Estampa interna com descrição especial do Arcanjo. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | ARCANJOS ] MCD. Do hebraico Gabriel, significa “Deus é minha força” ou “mensageiro de Deus”.Mensageiro divino de grande poder, o Arcanjo Gabriel anuncia os eventos que moldam o destino.É venerado como guia espiritual e mensageiro celestial, trazendo inspiração, clareza na comunicação e boas novas enunciações.É representado por símbolos como o lírio ou a trombeta.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>249.00 BRL</g:price>
       <g:sale_price>107.90 BRL</g:sale_price>
@@ -50675,7 +50675,7 @@
       <g:title>T-Shirt Arcanjo Gabriel Branco (GG / Branco)</g:title>
       <g:description>Ref.: 12612017-BBB Linha Arcanjos. Especificações do produto: Modelagem regular. · Estampa frontal arcanjo Gabriel. · Estampa alta ordem nas costas. · Etiqueta dupla MCD acima da barra frontal. · Estampa deslocada na lateral. · Estampa interna com descrição especial do Arcanjo. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | ARCANJOS ] MCD. Do hebraico Gabriel, significa “Deus é minha força” ou “mensageiro de Deus”.Mensageiro divino de grande poder, o Arcanjo Gabriel anuncia os eventos que moldam o destino.É venerado como guia espiritual e mensageiro celestial, trazendo inspiração, clareza na comunicação e boas novas enunciações.É representado por símbolos como o lírio ou a trombeta.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>249.00 BRL</g:price>
       <g:sale_price>107.90 BRL</g:sale_price>
@@ -50718,8 +50718,8 @@
       <g:id>1564530212</g:id>
       <g:title>T-Shirt Arcanjo Gabriel Preto (M / Preto)</g:title>
       <g:description>Ref.: 12612017-PPP Linha Arcanjos. Especificações do produto: Modelagem regular. · Estampa frontal arcanjo Gabriel. · Estampa alta ordem nas costas. · Etiqueta dupla MCD acima da barra frontal. · Estampa deslocada na lateral. · Estampa interna com descrição especial do Arcanjo. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | ARCANJOS ] MCD. Do hebraico Gabriel, significa “Deus é minha força” ou “mensageiro de Deus”.Mensageiro divino de grande poder, o Arcanjo Gabriel anuncia os eventos que moldam o destino.É venerado como guia espiritual e mensageiro celestial, trazendo inspiração, clareza na comunicação e boas novas enunciações.É representado por símbolos como o lírio ou a trombeta.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>249.00 BRL</g:price>
       <g:sale_price>107.90 BRL</g:sale_price>
@@ -50741,7 +50741,7 @@
       <g:title>T-Shirt Arcanjo Gabriel Preto (G / Preto)</g:title>
       <g:description>Ref.: 12612017-PPP Linha Arcanjos. Especificações do produto: Modelagem regular. · Estampa frontal arcanjo Gabriel. · Estampa alta ordem nas costas. · Etiqueta dupla MCD acima da barra frontal. · Estampa deslocada na lateral. · Estampa interna com descrição especial do Arcanjo. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | ARCANJOS ] MCD. Do hebraico Gabriel, significa “Deus é minha força” ou “mensageiro de Deus”.Mensageiro divino de grande poder, o Arcanjo Gabriel anuncia os eventos que moldam o destino.É venerado como guia espiritual e mensageiro celestial, trazendo inspiração, clareza na comunicação e boas novas enunciações.É representado por símbolos como o lírio ou a trombeta.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>249.00 BRL</g:price>
       <g:sale_price>107.90 BRL</g:sale_price>
@@ -51599,7 +51599,7 @@
       <g:title>Moletom Canguru Fechado Escorpion Creme Arcanjo (M / Creme Arcanjo)</g:title>
       <g:description>Ref.: 12513608-CRA Especificações do produto: · Linha Trombetas. · Modelagem regular. · Estampa frontal zero toque logo MCD. · Estampa deslocada scorpion localizada nas mangas. · Etiqueta bandeira embutida na lateral da barra. · Punho e barra em ribana. · Estampas costas grande Apocalipse trombetas. · Cadarço ajustador. · Etiqueta Clips embutida no capuz. · Tag personalizado MCD. Composição: 50% Algodão. 50% Poliéster. WINTER 25 [ APOCALYPSE | TROMBETAS ] MCD. As trombetas referem-se às revelações das catástrofes que iriam — e irão — ocorrer neste mundo após o surgimento dos 4 Cavaleiros do Apocalipse. Em teoria, 4 trombetas já foram tocadas, por isso retratamos a 5ª, 6ª e 7ª Trombeta.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>12</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>9</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>569.00 BRL</g:price>
       <g:sale_price>175.90 BRL</g:sale_price>
@@ -52655,7 +52655,7 @@
       <g:title>Boarshort Liso Core Chumbo (40 / Chumbo)</g:title>
       <g:description>Ref.: 12514002-CHB Especificações do produto: · Linha Carry Over. · Modelagem boardshort 19. · Etiqueta bandeira emborrachada aplicada na aleta. · Cordão ajustador + ilhós board espada. · Etiqueta pipa emborrachada aplicada na barra frontal. · Bolso traseiro com lapela e velcro. · Etiqueta bandeira more core embutida na lateral do bolso. · Tag personalizado MCD. Composição: 90% Poliéster. 10% Elastano.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>349.00 BRL</g:price>
       <g:sale_price>221.90 BRL</g:sale_price>
@@ -52985,7 +52985,7 @@
       <g:title>Moletom Canguru Fechado More Core Div. Vinho Dragon (G / Vinho Dragon)</g:title>
       <g:description>Ref.: 12413613-VRD Especificações do produto: · Modelagem canguru. · Estampa frontal More Core Division. · Capuz forrado. · Etiqueta MCD no capuz. · Cadarço ajustador. · Bolso canguru. · Estampa localizada na manga. · Etiqueta quadrada MCD localizada acima da barra. · Punhos e barra em ribana. · Tag personalizada MCD. Composição: 50% algodão, 50% poliéster.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>16</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>15</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>339.00 BRL</g:price>
       <g:sale_price>144.90 BRL</g:sale_price>
@@ -56901,7 +56901,7 @@
       <g:title>Short Elastico Core Cinza Concreto (P / Cinza Concreto)</g:title>
       <g:description>Ref.: 12626005-CZT Especificações do produto: · Linha Atemporal. · Modelagem short elástico. · Fita em gorgurão aplicada internamente na parte frontal do cós. · Cós com elástico interno. · Bolso duplo com ilhós com elástico e ajustadores. · Bordado MCD ponto cheio. · Bolso faca + forro. · Tag personalizado MCD. Composição: 53% Elastomultiester 47% Poliéster. SUMMER 25/26 [ COLAPSO | ATEMPORAL ] MCD. Linha que não é afetada ao passar do tempo, sempre se mantendo atual.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>14</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>13</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>449.00 BRL</g:price>
       <g:sale_price>211.90 BRL</g:sale_price>
@@ -60025,7 +60025,7 @@
       <g:title>Boardshort Arabesco Longo Preto (46 / Preto)</g:title>
       <g:description>Ref.: 12614103L-PPP Linha Caligraffiti. Especificações do produto: · Modelagem boardshort 20,5’. · Estampa full print arabescos. · Etiqueta emborrachada aplicada acima da barra. · Cadarço ajustador. · Bolso traseiro embutido. · Etiqueta more core division bordada acima do bolso. · Etiqueta borracha aplicada por baixo da aleta. · Tag personalizado MCD. Composição: 95% Poliéster 5% Elastano 20,5’ - 52 cm de comprimento. WINTER 26 [ TEMPUS | CALIGRAFFITI ] MCD. Herança da raiz californiana da MCD, uma linha forte que sempre está presente nas coleções. A união do tempo através da caligrafia ancestral e a contemporânea, das paredes das civilizações antigas aos muros e telas atuais.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>399.00 BRL</g:price>
       <g:sale_price>212.90 BRL</g:sale_price>
@@ -63171,7 +63171,7 @@
       <g:title>T-Shirt Regular Espada Peito Lenticular Preto (P / Preto)</g:title>
       <g:description>Ref.: 12622820-PPP Especificações do produto: · Linha Logomania. · Modelagem regular. · Estampa MCD espada localizada no peito lateral. · Reforço de gola. · Etiqueta bandeira embutida na lateral. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 25/26 [ COLAPSO | LOGOMANIA ] MCD. MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design inspirados em momentos atuais.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>149.00 BRL</g:price>
       <g:sale_price>58.90 BRL</g:sale_price>
@@ -64623,7 +64623,7 @@
       <g:title>T-Shirt Box-Fit Aviamentação Espada Ink Preto (P / Preto)</g:title>
       <g:description>Ref.: 12523002-PPP Especificações do produto: · Collab Especial MCD X Assassins Creed.. · Modelagem Boxfit. · Estampa localizada no peito com técnica em relevo. · Estampa maxi nas costas. · Etiqueta especial da collab na barra. · Tag exclusiva com selo holográfico que garante a originalidade do produto. Composição: 100% algodão. Meia malha penteada 30.1. Acompanha caixa exclusiva da linha.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>8</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>219.00 BRL</g:price>
       <g:sale_price>86.90 BRL</g:sale_price>
@@ -68297,7 +68297,7 @@
       <g:title>Birken Mcd Black Feminino Preto (36 / Preto)</g:title>
       <g:description>Ref.: 124210615-PPP MCD MEX // LA TRADICÍON O México retratado através de sua cultura ancestral e comportamento atual. “La tradición” vem para relatar a história, tradições e costumes diversos do México. LINHA LOGOMANIA MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design voltados para o lado institucional da marca. Especificações do produto: · Cor Preta. · Solado Anatômico. · Tiras frontais . · Assinatura MCD na sola. Composição: Sola de borracha e tira PVC.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>179.90 BRL</g:price>
       <g:sale_price>101.90 BRL</g:sale_price>
@@ -68385,7 +68385,7 @@
       <g:title>Birken Mcd Black Feminino Preto (40 / Preto)</g:title>
       <g:description>Ref.: 124210615-PPP MCD MEX // LA TRADICÍON O México retratado através de sua cultura ancestral e comportamento atual. “La tradición” vem para relatar a história, tradições e costumes diversos do México. LINHA LOGOMANIA MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design voltados para o lado institucional da marca. Especificações do produto: · Cor Preta. · Solado Anatômico. · Tiras frontais . · Assinatura MCD na sola. Composição: Sola de borracha e tira PVC.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>179.90 BRL</g:price>
       <g:sale_price>101.90 BRL</g:sale_price>
@@ -69793,7 +69793,7 @@
       <g:title>T-Shirt Regular M/C Com Aviamentaçao Hod Preto (M / Preto)</g:title>
       <g:description>Ref.: 12613003-PPP · Linha Golden era. Especificações do produto: · Modelagem Regular. · Estampa frontal Golden era X MCD. · Reforço de gola. · Etiqueta bordado core is about + caveira acima da barra costas. · Estampa espada mcd abaixo da gola costas. · Acompanha caixa personalizada golden era. · Tag personalizado MCD. Composição: 100% algodão. Malha 150g. WINTER 26 [ TEMPUS | GOLDEN ERA MCD. Para a MCD o tempo sempre foi ouro. Depois da Golden Core chega a Golden Era, uma reinterpretação dentro da coleção Tempus que foi inspirada na era do Renascentismo X o cenário contemporâneo.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>229.00 BRL</g:price>
       <g:sale_price>86.90 BRL</g:sale_price>
@@ -70387,7 +70387,7 @@
       <g:title>T-Shirt Especial Mj Lettering Preto (G / Preto)</g:title>
       <g:description>Ref.: 12622030-PPP Especificações do produto: · Linha Lettering. · Modelagem regular. · Manga japonesa. · Estampa More Core + espada no peito lateral. · Reforço de gola. · Estampa More Core de ombro a ombro nas costas. · Etiqueta bordado “Core is About” + caveira aplicada acima da barra costas. · Tag personalizado MCD. Composição: 100% Algodão. Summer 25_26 / Conjuntos Lettering</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>199.00 BRL</g:price>
       <g:sale_price>92.90 BRL</g:sale_price>
@@ -71509,7 +71509,7 @@
       <g:title>Swallows Fitão 1.10 Aba Reta Flexfit Cinza (U / Cinza)</g:title>
       <g:description>Ref.: 12616513-CC6 Especificações do produto: · Modelagem aba reta. · Etiqueta MCD aplicada no fecho. · Fechamento com fivela de metal personalizada e fita em couro. · Placa de metal MCD golden era. · Bordado interno na aba. · Aba com detalhes pontilhado. · Tag personalizado MCD. Composição: Tamanho Único / Flexfit 110</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>479.00 BRL</g:price>
       <g:sale_price>214.90 BRL</g:sale_price>
@@ -75050,8 +75050,8 @@
       <g:id>1564825596</g:id>
       <g:title>T-Shirt Box Fit Fire Branco (P / Branco)</g:title>
       <g:description>Ref.: 12622603-BBB · Linha Fúria. Especificações do produto: · Modelagem box fit. · Estampa frontal silk espada . · Estampa more core fire nas costas. · Etiqueta MCD + Etiqueta core is about. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 25/26 [ COLAPSO | FÚRIA ] MCD.. A Linha Fúria traz a percepção de uma civilização que sobreviveria a uma devastação e tenta se reestruturar em novas adversidades..</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>269.00 BRL</g:price>
       <g:sale_price>110.90 BRL</g:sale_price>
@@ -77844,8 +77844,8 @@
       <g:id>1564882183</g:id>
       <g:title>T-Shirt Oversized Linha Do Tempo Preto (G1 / Preto)</g:title>
       <g:description>Ref.: 12622839X-PPP LINHA Atemporal Linha que não é afetada ao passar do tempo, sempre se mantendo atual. Especificações do produto: · Modelagem Regular. · Estampa frontal Linha do Tempo MCD no peito. · Estampa costas elementos MCD. · Etiqueta bandeira vertical embutida na lateral. · Tag personalizado MCD. · Reforço de gola. Composição: 100% algodão. SUMMER 25/26 [ COLAPSO | ATEMPORAL ] MCD.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       <g:sale_price>89.00 BRL</g:sale_price>
@@ -77860,7 +77860,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564882201</g:id>
@@ -77882,7 +77882,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564882225</g:id>
@@ -77904,7 +77904,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564882246</g:id>
@@ -77926,7 +77926,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1564882501</g:id>
@@ -77977,7 +77977,7 @@
       <g:title>Meia Cano Médio Mcd Classic Azul Deep (39/43 / Azul Deep)</g:title>
       <g:description>Ref.: 11116601-AZD LINHA CLASSICS Produtos clássicos e contemporâneos. São peças minimalistas onde exploramos apenas o logo como assinaturas. Disponíveis em mais opções de cores; são produtos coringas na coleção. Especificações do produto: · Meia cano alto. · Estampa na sola e na lateral. · Tecido Jaquard. Composição: 85% algodão, 11% poliamida, 2% elastodieno, 2% elastano.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>93</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>90</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>49.00 BRL</g:price>
       <g:sale_price>24.90 BRL</g:sale_price>
@@ -78878,8 +78878,8 @@
       <g:id>1564898306</g:id>
       <g:title>Aba Reta Strap Black (Preto) (U / Black (Preto) Preto (Most))</g:title>
       <g:description>Ref.: 12626529-BLK Especificações do produto: · Modelagem aba reta. · Bordado espada na parte frontal e na aba. · Fechamento com fivela de metal personalizada e fita em couro. · Tag personalizado MCD. Composição: Lã acrílica — 87% Acrílico / 11% Lã / 2% Elastano. Tamanho Único / Linha Tribal</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>399.00 BRL</g:price>
       <g:sale_price>158.90 BRL</g:sale_price>
@@ -78894,7 +78894,7 @@
       <g:product_type>Shop &gt; Acessórios &gt; Boné</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Bones</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564899079</g:id>
@@ -79825,7 +79825,7 @@
       <g:title>Regata Especial Caligraffiti Preto (M / Preto)</g:title>
       <g:description>Ref.: 12622202-PPP Especificações do produto: · Linha Caligraffiti. · Modelagem machão. · Estampa frontal abaixo da gola, More Core. · Etiqueta aplicada acima da barra costas. · Reforço de gola. · Cava a fio. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26 [ COLAPSO | CALIGRAFFITI ] MCD. Herança da raiz californiana da MCD. Uma linha que sempre está presente nas coleções.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>9</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>8</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>219.00 BRL</g:price>
       <g:sale_price>69.00 BRL</g:sale_price>
@@ -80551,7 +80551,7 @@
       <g:title>Gorro Marinheiro More Core Ocre Barbaro (U / Ocre Barbaro)</g:title>
       <g:description>Ref.: 12515404-OCB Especificações do produto: · Linha Logomania. · Modelagem Tradicional. · Etiqueta more core horizontal bordada. · Tag personalizado MCD. Composição: 100% Acrilico.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>30</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>29</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>169.00 BRL</g:price>
       <g:sale_price>75.90 BRL</g:sale_price>
@@ -81622,14 +81622,14 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564966789</g:id>
       <g:title>T-Shirt Regular M/C More Core Division F Branco (M / Branco)</g:title>
       <g:description>Ref.: 12612839-BBB Linha Atemporal. Especificações do produto: · Modelagem regular. · Estampa peito frente More Core Division. · Bandeira vertical embutida. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | ATEMPORAL ] MCD. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>159.00 BRL</g:price>
       <g:sale_price>73.90 BRL</g:sale_price>
@@ -81644,7 +81644,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564966803</g:id>
@@ -81666,7 +81666,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564966822</g:id>
@@ -81688,7 +81688,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1564966942</g:id>
@@ -82047,7 +82047,7 @@
       <g:title>Chinelo Flip-Flop B&amp;W Branco (37/38 / Branco)</g:title>
       <g:description>Ref.: 126210607-BBB LINHA LOGOMANIA Especificações do produto: · Modelagem flip flop. · Chinelo de dedo. · Solado tradicional. · Serigrafia estampa more core division. · Estampa MCD + logo localizada na tira. Composição: Solado de borracha com tira de PVC. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>89.90 BRL</g:price>
       <g:sale_price>53.94 BRL</g:sale_price>
@@ -83015,7 +83015,7 @@
       <g:title>Meia Golden Cano Médio Preto (39/43 / Preto)</g:title>
       <g:description>Ref.: 12616607-PPP Especificações do produto: · Meia cano alto. · Tecido Jacquard. · Estampa golden era. · Estampa tribal. · Embalagem MCD. Composição: 85% algodão, 11% poliamida, 2% elastodieno, 2% elastano.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>22</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>20</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>79.00 BRL</g:price>
       <g:sale_price>30.90 BRL</g:sale_price>
@@ -83257,7 +83257,7 @@
       <g:title>Chaveiro Boné Fitão Mcd Preto (U / Preto)</g:title>
       <g:description>Ref.: 12616401-PPP Especificações do produto: · Logo branco. · Impressão 3D. · Boné preto. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>49.00 BRL</g:price>
       <g:sale_price>24.90 BRL</g:sale_price>
@@ -83983,7 +83983,7 @@
       <g:title>T-Shirt Especial More Core Marrom Expresso (GG / Marrom Expresso)</g:title>
       <g:description>Ref.: 12722014-MRX Linha Rayado Negro. Linha de listrados que traz a união do clássico e o contemporâneo. são tecidos especiais em fio tinto e maquinetados de diversas gramaturas, conferindo sofisticação e modernidade a essa padronagem atemporal. Especificações do produto: · Modelagem Regular. · Etiqueta MCD termocolante no peito lateral. · Reforço de gola. · Etiqueta decorativa MCD acima da barra costas. · Tag personalizado MCD. Composição: 100% algodão Tecido Estocolmo 190G. SUMMER 26/27 / FIDELIDA| RAYADO NEGRO ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>37</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>36</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>269.00 BRL</g:price>
       <g:sale_price>188.30 BRL</g:sale_price>
@@ -84071,7 +84071,7 @@
       <g:title>T-Shirt Especial More Core Off White (GG / Off White)</g:title>
       <g:description>Ref.: 12722014-OFW Linha Rayado Negro. Linha de listrados que traz a união do clássico e o contemporâneo. são tecidos especiais em fio tinto e maquinetados de diversas gramaturas, conferindo sofisticação e modernidade a essa padronagem atemporal. Especificações do produto: · Modelagem Regular. · Etiqueta MCD termocolante no peito lateral. · Reforço de gola. · Etiqueta decorativa MCD acima da barra costas. · Tag personalizado MCD. Composição: 100% algodão Tecido Estocolmo 190G. SUMMER 26/27 / FIDELIDA| RAYADO NEGRO ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>269.00 BRL</g:price>
       <g:sale_price>188.30 BRL</g:sale_price>
@@ -85083,7 +85083,7 @@
       <g:title>Box Fit Listrada Preto (M / Preto)</g:title>
       <g:description>Ref.: 12722615-PPP Linha Rayado Negro. Linha de listrados que traz a união do clássico e o contemporâneo. são tecidos especiais em fio tinto e maquinetados de diversas gramaturas, conferindo sofisticação e modernidade a essa padronagem atemporal. Especificações do produto: · Modelagem box fit. · Etiqueta emborrachada aplicada no centro. · Reforço de gola. · Etiqueta decorativa MCD acima da barra costas. · Tag personalizado MCD. Composição: Fibras diversas Tecido:Canelado eco330G. SUMMER 26/27 / FIDELIDA| RAYADO NEGRO ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>9</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>8</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>299.00 BRL</g:price>
       
@@ -87283,7 +87283,7 @@
       <g:title>Camiseta Regular Lateral Caligrafiti Bor Verde Vitral (M / Verde Vitral)</g:title>
       <g:description>Ref.: 12722813-VRL Linha Caligraffiti. Herança da raiz californiana da MCD, uma linha forte que sempre está presente nas nossas coleções. A união do tempo através da caligrafia ancestral e a contemporânea, das paredes das civilizações antigas aos muros e telas atuais. Especificações do produto: · Modelagem regular. · Bordado MCD vertical no peito lateral. · Reforço de gola. · Etiqueta bandeira vertical More core division. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDA| CALIGRAFFITI MCD|.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>169.00 BRL</g:price>
       <g:sale_price>118.30 BRL</g:sale_price>
@@ -87547,7 +87547,7 @@
       <g:title>Moletom Canguru Fechado More Core Div. Preto (M / Preto)</g:title>
       <g:description>Ref.: 12413613-PPP Especificações do produto: · Modelagem canguru. · Estampa frontal More Core Division. · Capuz forrado. · Etiqueta MCD no capuz. · Cadarço ajustador. · Bolso canguru. · Estampa localizada na manga. · Etiqueta quadrada MCD localizada acima da barra. · Punhos e barra em ribana. · Tag personalizada MCD. Composição: 50% algodão, 50% poliéster.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>9</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>8</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>339.00 BRL</g:price>
       <g:sale_price>144.90 BRL</g:sale_price>
@@ -88316,8 +88316,8 @@
       <g:id>1574684930</g:id>
       <g:title>Camiseta Regular Lateral Adaga Rosa Preto (P / Preto)</g:title>
       <g:description>Ref.: 12722814-PPP Linha La rosa negra. A rosa negra carrega profundo significado ligado ao renascimento e resiliência, na esperança de que algo novo e mais forte ressurgir. na tatuagem e na arte popular mexicana pode simbolizar a superação de grandes adversidades mostrando a força de quem sobreviveu a momentos difíceis. também pode ser encontrada em celebrações religiosas modernas, como o dia de los muertos. Especificações do produto: · Modelagem regular. · Estampa frontal adaga rosa peito lateral. · Reforço de gola. · Etiqueta more core embutida na lateral. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDA| LA ROSA NEGRA MCD|.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>159.00 BRL</g:price>
       <g:sale_price>111.30 BRL</g:sale_price>
@@ -88332,7 +88332,7 @@
       <g:product_type>Shop &gt; Camisetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1574684936</g:id>
@@ -88354,7 +88354,7 @@
       <g:product_type>Shop &gt; Camisetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1574684945</g:id>
@@ -88376,7 +88376,7 @@
       <g:product_type>Shop &gt; Camisetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1574684954</g:id>
@@ -88398,7 +88398,7 @@
       <g:product_type>Shop &gt; Camisetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1574685027</g:id>
@@ -89747,7 +89747,7 @@
       <g:title>Camiseta Regular Costas Rosa Caveira Preto (M / Preto)</g:title>
       <g:description>Ref.: 12722823-PPP Linha La rosa negra. A rosa negra carrega profundo significado ligado ao renascimento e resiliência, na esperança de que algo novo e mais forte ressurgir. na tatuagem e na arte popular mexicana pode simbolizar a superação de grandes adversidades mostrando a força de quem sobreviveu a momentos difíceis. também pode ser encontrada em celebrações religiosas modernas, como o dia de los muertos. Especificações do produto: · Modelagem regular. · Estampa frontal la rosa negra MCD. · Reforço de gola. · Etiqueta more core embutida na lateral. · Estampa rosa caveira localizada nas costas. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDA| LA ROSA NEGRA MCD|.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>9</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>179.00 BRL</g:price>
       <g:sale_price>125.30 BRL</g:sale_price>
@@ -90076,8 +90076,8 @@
       <g:id>1574717556</g:id>
       <g:title>Camiseta Regular Costas Guadalupe Caveir Marrom Expresso (P / Marrom Expresso)</g:title>
       <g:description>Ref.: 12722825-MRX Linha Milagro. Em milagro ( traduzido como milagre ) a virgem de guadalupe é nossa figura central, sendo um símbolo cultural atemporal. também abordamos a narrativa de fé ligada a intervenção divina, fonte de força e resistência aos seus devotos latino - americano. Especificações do produto: · Modelagem regular. · Estampa frontal Skull, serpent and guadalupe. · Reforço de gola. · Etiqueta bandeira embutida na lateral. · Estampas costas more core division Guadalupe. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDA| MILAGRO MCD|.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>189.00 BRL</g:price>
       <g:sale_price>132.30 BRL</g:sale_price>
@@ -90092,7 +90092,7 @@
       <g:product_type>Shop &gt; Camisetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1574717560</g:id>
@@ -90114,7 +90114,7 @@
       <g:product_type>Shop &gt; Camisetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1574717563</g:id>
@@ -90136,7 +90136,7 @@
       <g:product_type>Shop &gt; Camisetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1574717565</g:id>
@@ -90158,7 +90158,7 @@
       <g:product_type>Shop &gt; Camisetas</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1574717621</g:id>
@@ -92871,7 +92871,7 @@
       <g:title>T-Shirt Box Fit Mcd Verde Militar (GG / Verde Militar)</g:title>
       <g:description>Ref.: 12512623-VMT Especificações do produto: · Modelagem box fit. · Etiqueta retangular more core na barra costas. · Estampa frontal espada no peito. · Reforço de gola. · Estampa more core division no centro das costas. · Tag personalizado MCD. Composição: 100% Algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>169.00 BRL</g:price>
       <g:sale_price>78.00 BRL</g:sale_price>
@@ -92892,8 +92892,8 @@
       <g:id>1575555678</g:id>
       <g:title>Moletom Canguru Fechado Leviathan Cinza Stone (P / Cinza Stone)</g:title>
       <g:description>Ref.: 12413607-CZS</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>499.00 BRL</g:price>
       <g:sale_price>149.90 BRL</g:sale_price>
@@ -92908,14 +92908,14 @@
       <g:product_type>Shop &gt; Bermudas &gt; Moletom</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1575555686</g:id>
       <g:title>Moletom Canguru Fechado Leviathan Cinza Stone (M / Cinza Stone)</g:title>
       <g:description>Ref.: 12413607-CZS</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>499.00 BRL</g:price>
       <g:sale_price>149.90 BRL</g:sale_price>
@@ -92930,14 +92930,14 @@
       <g:product_type>Shop &gt; Bermudas &gt; Moletom</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1575555696</g:id>
       <g:title>Moletom Canguru Fechado Leviathan Cinza Stone (G / Cinza Stone)</g:title>
       <g:description>Ref.: 12413607-CZS</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>499.00 BRL</g:price>
       <g:sale_price>149.90 BRL</g:sale_price>
@@ -92952,7 +92952,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Moletom</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1575555707</g:id>
@@ -92974,7 +92974,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Moletom</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1575755424</g:id>
@@ -94455,7 +94455,7 @@
       <g:title>T-Shirt Especial Mj Rosas Preto (M / Preto)</g:title>
       <g:description>Ref.: 12722001-PPP Linha La rosa negro. A rosa negra carrega profundo significado ligado ao renascimento e resiliência, na esperança de que algo novo e mais forte ressurgir. na tatuagem e na arte popular mexicana pode simbolizar a superação de grandes adversidades mostrando a força de quem sobreviveu a momentos difíceis. também pode ser encontrada em celebrações religiosas modernas, como o dia de los muertos. Especificações do produto: · Modelagem regular. · Estampa frontal MCD em relevo. · Reforço de gola. · Estampa lateral e ombro. · Etiqueta dupla MCD acima da barra costas. · Manga japonesa. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDAD| LA ROSA NEGRA MCD|.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       <g:sale_price>167.30 BRL</g:sale_price>
@@ -95247,7 +95247,7 @@
       <g:title>T-Shirt Especial Malhão Caligraffiti Preto (M / Preto)</g:title>
       <g:description>Ref.: 12722015-PPP Linha Caligraffiti. Herança da raiz californiana da MCD, uma linha forte que sempre está presente nas nossas coleções. A união do tempo através da caligrafia ancestral e a contemporânea, das paredes das civilizações antigas aos muros e telas atuais. Especificações do produto: · Modelagem regular. · Estampa frontal MCD relevo. · Reforço de gola. · Bordado caligraffiti ao redor de toda a manga. · Etiqueta decorativa acima da barra costas. · Estampa bordado nas mangas. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDA| CALIGRAFFITI MCD|.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>12</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>11</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>229.00 BRL</g:price>
       
@@ -95423,7 +95423,7 @@
       <g:title>T-Shirt Especial Mj Espada Preto (M / Preto)</g:title>
       <g:description>Ref.: 12722007-PPP Linha Logomania. A marca em primeiro plano, essa linha trabalha todas as versões de logos, topografias e design inspirados em momentos atuais. Especificações do produto: · Modelagem regular. · Estampa frontal espada nas laterais. · Reforço de gola. · Estampa frontal MCD em relevo. · Etiqueta dupla MCD acima da barra costas. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDA| LOGOMANIA ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       
@@ -95445,7 +95445,7 @@
       <g:title>T-Shirt Especial Mj Espada Preto (G / Preto)</g:title>
       <g:description>Ref.: 12722007-PPP Linha Logomania. A marca em primeiro plano, essa linha trabalha todas as versões de logos, topografias e design inspirados em momentos atuais. Especificações do produto: · Modelagem regular. · Estampa frontal espada nas laterais. · Reforço de gola. · Estampa frontal MCD em relevo. · Etiqueta dupla MCD acima da barra costas. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDA| LOGOMANIA ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       
@@ -95797,7 +95797,7 @@
       <g:title>Camiseta Regular Costas Lucha Libre Bege Nevoeiro (G / Bege Nevoeiro)</g:title>
       <g:description>Ref.: 12722832-BGN Linha en ti confio. Uma linha de artes que une Jesus, a virgem Maria, terços e anjos. Na cultura mexicana pode ser descrita como uma expressão vibrante da arte sacra popular. essa mistura reflete sincretismo e devoção. Especificações do produto: · Modelagem regular. · Estampa frontal no peito lateral. · Reforço de gola. · Etiqueta bandeira embutida na lateral. · Estampa Lucha libre costas. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDAD| EN TI CONFIO MCD|.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>189.00 BRL</g:price>
       
@@ -96413,7 +96413,7 @@
       <g:title>Camiseta Regular More Core Division Curs Bege Nevoeiro (G / Bege Nevoeiro)</g:title>
       <g:description>Ref.: 12722841-BGN Linha Atemporal. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD. Especificações do produto: · Modelagem regular. · Estampa frontal more core division. · Reforço de gola. · Etiqueta bandeira more core division vertical. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDA| ATEMPORAL MCD|.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>149.00 BRL</g:price>
       <g:sale_price>104.30 BRL</g:sale_price>
@@ -97095,7 +97095,7 @@
       <g:title>Camiseta Regular Oração Verde Vitral (M / Verde Vitral)</g:title>
       <g:description>Ref.: 12722843-VRL Linha Milagro. Em milagro ( traduzido como milagre ) a virgem de guadalupe é nossa figura central, sendo um símbolo cultural atemporal. também abordamos a narrativa de fé ligada a intervenção divina, fonte de força e resistência aos seus devotos latino - americano. Especificações do produto: · Modelagem regular. · Estampa frontal MCD espada peito lateral. · Reforço de gola. · Etiqueta bandeira embutida na lateral. · Estampa MCD peito lateral. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 | FIDELIDADE | MILAGRO MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>8</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>149.00 BRL</g:price>
       <g:sale_price>104.30 BRL</g:sale_price>
@@ -98459,7 +98459,7 @@
       <g:title>T-Shirt Box Fit Chronus Preto (M / Preto)</g:title>
       <g:description>Ref.: 12612612-PPP 3</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>8</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>299.00 BRL</g:price>
       <g:sale_price>118.90 BRL</g:sale_price>
@@ -98569,7 +98569,7 @@
       <g:title>T-Shirt Box Fit Mcd Relevo Bege (G / Bege)</g:title>
       <g:description>Ref.: 12612618-KK1 Especificações do produto: Linha Logomania. · Modelagem Box Fit. · Estampa frontal MCD em relevo. · Reforço de gola. · Etiqueta caveira + core is about localizada abaixo da gola costas. · Estampa reta more core division nas costas. · Tag personalizada MCD. Composição: 100% algodão. WINTER 26 [ TEMPUS | LOGOMANIA ] MCD. MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design inspirados em momentos atuais.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>289.00 BRL</g:price>
       <g:sale_price>119.90 BRL</g:sale_price>
@@ -98657,7 +98657,7 @@
       <g:title>T-Shirt Box Fit Mcd Relevo Preto (G / Preto)</g:title>
       <g:description>Ref.: 12612618-PPP Especificações do produto: Linha Logomania. · Modelagem Box Fit. · Estampa frontal MCD em relevo. · Reforço de gola. · Etiqueta caveira + core is about localizada abaixo da gola costas. · Estampa reta more core division nas costas. · Tag personalizada MCD. Composição: 100% algodão. WINTER 26 [ TEMPUS | LOGOMANIA ] MCD. MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design inspirados em momentos atuais.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>13</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>14</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>289.00 BRL</g:price>
       <g:sale_price>114.90 BRL</g:sale_price>
@@ -98745,7 +98745,7 @@
       <g:title>Calça Sarja Slim Fit Ferrugem Maple (42 / Ferrugem Maple)</g:title>
       <g:description>Ref.: 12614601-FRM Especificações do produto: · Modelagem slim fit. · Bolsos relógio. · Botão flexível. · Etiqueta bandeira espada embutida no bolso. · Passantes. · Bolsos traseiros. · Etiqueta de couro MCD no cós. · Filigrana no bolso. · Rebite de caveira. · Tag personalizado MCD. Composição: 98% Algodão 2% Elastano.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>399.00 BRL</g:price>
       <g:sale_price>165.90 BRL</g:sale_price>
@@ -100087,7 +100087,7 @@
       <g:title>Walk Denim Cargo Loose Indigo (40 / Indigo)</g:title>
       <g:description>Ref.: 12723407-III Especificações do produto: · Modelagem loose fit. · Bolso faca nas laterais. · Rebite de caveira MCD. · Bolsos traseiros. · Etiqueta de couro embutida no cós. · Fechamento em zíper. · Passantes. · Bolsos nas laterais. · Etiqueta bordada termocolante MCD. · Tag personalizado MCD. · Promoção válida até 15/02/2027. Composição: 100% Algodão. SUMMER 26/27 - MCDENIM. Scratch Card: Tag raspado e premiado válido apenas com selo holográfico anti-fraude. Compras realizadas no site MCD ou em outros e-commerces devem entrar em contato pelo SAC MCD, informando o número do seu pedido e enviando a Nota Fiscal para reivindicar seu prêmio. Será enviado um código de postagem para envio do tag premiado para a MCD. Após c</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>10</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>9</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>499.00 BRL</g:price>
       
@@ -101011,7 +101011,7 @@
       <g:title>Shorts Elastico Concreto Verde (M / Verde)</g:title>
       <g:description>Ref.: 12726002-VVV Especificações do produto: · Linha Atemporal. · Modelagem Short com elástico. · Etiqueta MCD aplicada no bolso frontal. · Bolso sobreposto. · Cadarço ajustador. · Bolso interno. · Cós com elástico. · Tag personalizado MCD. Composição: 88% Poliamida 12% Elastano. SUMMER 26/27 | FIDELIDAD | ATEMPORAL MCD Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>31</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>30</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>379.00 BRL</g:price>
       <g:sale_price>265.30 BRL</g:sale_price>
@@ -101187,7 +101187,7 @@
       <g:title>Boardshorts Rosas Negras Longo Preto (48 / Preto)</g:title>
       <g:description>Ref.: 12724108L-PPP Especificações do produto: · Linha La Rosa Negra. · Modelagem Boardshort 20,5&quot;. · Estampa Full Print Rosas. · Bolso traseiro embutido. · Etiqueta emborrachada aplicada na aleta. · Ilhós personalizado MCD. · Etiqueta pipa emborrachada acima da barra frontal. · Cadarço ajustador. · Tag personalizado MCD. Composição: 93% Poliéster 7% Elastano. SUMMER 26/27 | FIDELIDAD | LA ROSA NEGRA MCD A rosa negra carrega profundo significado ligado ao renascimento e à resiliência, na esperança de que algo novo e mais forte possa ressurgir. Na tatuagem e na arte popular mexicana, pode simbolizar a superação de grandes adversidades, mostrando a força de quem sobreviveu a momentos difíceis. Também pode ser encontrada em</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>399.00 BRL</g:price>
       <g:sale_price>279.30 BRL</g:sale_price>
@@ -101759,7 +101759,7 @@
       <g:title>Regata Box Fit More Core Lb Branco (G / Branco)</g:title>
       <g:description>Ref.: 12722207-BBB Especificações do produto: · Modelagem Machão. · Gola Rebatida. · Estampa peito frontal. · Etiqueta MCD Vertical. · Cava a Fio com Pesponto 1g. · Etiqueta MCD bordada interna. · Reforço de gola. · Tag personalizado MCD. Composição: 100% algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>9</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>8</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>219.00 BRL</g:price>
       <g:sale_price>124.90 BRL</g:sale_price>
@@ -102066,8 +102066,8 @@
       <g:id>1604714684</g:id>
       <g:title>Polo Mcd Branco (G / Branco)</g:title>
       <g:description>Ref.: 12512405-BBB · Modelagem Polo regular. · Etiqueta MCD no peito lateral. · Reforço de gola. · Botões abaixo da gola. · Tag personalizado MCD. Composição: 96% Algodão 4% Elastano. .</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>339.00 BRL</g:price>
       <g:sale_price>135.90 BRL</g:sale_price>
@@ -102749,7 +102749,7 @@
       <g:title>T-Shirt Box Fit Cut Mcd Marrom Ruina (M / Marrom Ruina)</g:title>
       <g:description>Ref.: 12612614-MRU Linha Atemporal. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD. Especificações do produto: · Modelagem box fit. · Estampa frontal more core division. · Etiqueta caveira + core is about abaixo da gola costas. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | ATEMPORAL ] MCD. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>279.00 BRL</g:price>
       <g:sale_price>83.90 BRL</g:sale_price>
@@ -103431,7 +103431,7 @@
       <g:title>Camiseta Regular Milagro Marrom Expresso (G / Marrom Expresso)</g:title>
       <g:description>Ref.: 12722839-MRX 12722839 Linha Milagro Modelagem Regular Reforço de Gola Etiqueta Bandeira More Core Embutida na Lateral Estampa Frontal Milagro More Core no Peito Estampa Milagro nas Costas Abaixo da Gola Tag Personalizado MCD Composição 100% Algodão SUMMER 26/27 | FIDELIDADE | MILAGRO MCD Em Milagro (traduzido como milagre), a Virgem de Guadalupe é nossa figura central, sendo um símbolo cultural atemporal. Também abordamos a narrativa de fé ligada à intervenção divina, fonte de força e resistência aos seus devotos latino-americanos.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>179.00 BRL</g:price>
       
@@ -103607,7 +103607,7 @@
       <g:title>Camiseta Regular Costas Caligrafiti Curs Bege Nevoeiro (G / Bege Nevoeiro)</g:title>
       <g:description>Ref.: 12722837-BGN 12722837 Linha Caligraffiti Modelagem Regular Estampa Caligraffiti Cursivo no Peito Lateral Reforço de Gola Estampa More Core Division Vertical nas Costas Etiqueta Vertical More Core Division Tag Personalizado MCD Composição 100% Algodão SUMMER 26/27 / FIDELIDA| CALIGRAFFITI MCD| Herança da raiz californiana da MCD, uma linha forte que sempre está presente nas nossas coleções. A união do tempo através da caligrafia ancestral e a contemporânea, das paredes das civilizações antigas aos muros e telas atuais.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>179.00 BRL</g:price>
       <g:sale_price>125.30 BRL</g:sale_price>
@@ -104156,8 +104156,8 @@
       <g:id>1606240603</g:id>
       <g:title>Camiseta Regular Costas Dados Branco (GG / Branco)</g:title>
       <g:description>Ref.: 12722848-BBB Linha Plata Modelagem Regular Estampa Frontal de Dados no Peito Lateral Reforço de Gola Etiqueta More Core Embutida na Lateral Estampa MCD Localizada Abaixo da Gola nas Costas Tag Personalizado MCD Composição 100% Algodão SUMMER 26/27 / FIDELIDA| PLATA MCD| Os jogos de apostas são uma forma de resistência, pois historicamente permitiram que comunidades marginalizadas encontrassem caminhos para melhorar sua situação financeira. A rosa de</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>159.00 BRL</g:price>
       <g:sale_price>111.30 BRL</g:sale_price>
@@ -105279,7 +105279,7 @@
       <g:title>Regata Box Fit Milagro Bege Nevoeiro (M / Bege Nevoeiro)</g:title>
       <g:description>Ref.: 12722203-BGN Regata Especial Milagro MCD A Regata Especial Milagro MCD traz uma construção limpa, urbana e carregada da essência More Core. Confeccionada em 100% algodão , possui modelagem machão, gola estruturada em ribana e cavas com acabamento a fio. A arte frontal Milagro combina técnicas de toque zero e relevo , criando textura e personalidade sem excessos. Modelagem: Machão Composição: 100% algodão Tecido: Malha 2CBS Gola: Ribana 2x1 Estampa: Toque zero + relevo Grade: P ao GG Referência: 1272.2203 MCD — Core is about originality, not newness.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>219.00 BRL</g:price>
       <g:sale_price>153.30 BRL</g:sale_price>
@@ -106995,7 +106995,7 @@
       <g:title>T-Shirt Oversized More Core Caligrafitti Preto (G1 / Preto)</g:title>
       <g:description>Ref.: 12512817X-PPP Especificações do produto: · Linha Caligraffiti. · Modelagem Oversized. · Estampa frontal puff prensado. · Reforço de gola. · Etiqueta bandeira embutida na lateral. · Tag personalizado MCD. Composição: 100% algodão. WINTER 25 [ APOCALYPSE | CALIGRAFFITI ] MCD. Herança da raiz californiana da MCD, uma linha que sempre está presente nas coleções, dessa vez com uma inspiração em tipografias de bandas de metal e estética gótica. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>199.00 BRL</g:price>
       <g:sale_price>92.90 BRL</g:sale_price>
@@ -107127,7 +107127,7 @@
       <g:title>Moletom Careca Leve Skull Preto (G / Preto)</g:title>
       <g:description>Ref.: 12513202-PPP Especificações do produto: · Linha Logomania. · Modelagem regular. · Estampa frontal em plastisol prensado + relevo na caveira. · Reforço de gola. · Punho e barra em ribana. · Etiqueta MCD aplicada acima da barra costas. · Tag personalizado MCD. Composição: 50% Poliéster. 50% Algodão. WINTER 25 [ APOCALYPSE | LOGOMANIA ] MCD. MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design voltados para o lado institucional da marca. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>8</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>7</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>359.00 BRL</g:price>
       <g:sale_price>185.90 BRL</g:sale_price>
@@ -107831,7 +107831,7 @@
       <g:title>Calça Sarja Loose 1 Marinho (42 / Marinho)</g:title>
       <g:description>Ref.: 12524604-MR1 Especificações do produto: · Modelagem Loose Fit. · Bolso faca rebatido + rebite caveira. · Passantes. · Zíper de metal médio 18 cm niquelado. · Bolso chapado carpinteiro. · Etiqueta bandeira espada embutida na lateral. · Bolsos traseiros. · Aleta ajustador + botão 4 furos More Core. · Alça dobrada 2,5 cm embutida no bolso e na lateral da peça. Composição: 67% Algodão. 33% Poliéster. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>22</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>21</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>549.00 BRL</g:price>
       <g:sale_price>197.90 BRL</g:sale_price>
@@ -108182,8 +108182,8 @@
       <g:id>1609134024</g:id>
       <g:title>T-Shirt Regular M/C Ampulheta Fotocrômic Branco (P / Branco)</g:title>
       <g:description>Ref.: 12612814-BBB Linha logomania. MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e design inspirados em momentos atuais. Especificações do produto: · Modelagem regular. · Estampa frontal MCD ampulheta. · Etiqueta bandeira vertical embutida. · Técnica especial reage ao Sol. · Reforço de gola. · Tag personalizado MCD. Composição: 100% algodão. WINTER 26 [ TEMPUS | LOGOMANIA ] MCD.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>179.00 BRL</g:price>
       <g:sale_price>70.90 BRL</g:sale_price>
@@ -109524,8 +109524,8 @@
       <g:id>1614199918</g:id>
       <g:title>Moletom Careca Mcd Preto (P / Preto)</g:title>
       <g:description>Ref.: 12613205-PPP Moletom Careca MCD Da coleção Inverno 26 , o Moletom Careca MCD possui modelagem regular e é confeccionado em moletom Wave felpado 280 g, com 67% algodão e 33% poliéster . O modelo apresenta aplicação frontal MCD em silk zero toque , gola em ribana e acabamento estruturado em punhos e barra. Conta ainda com reforço interno de gola em cadarço espinha de peixe e etiqueta lateral More Core Division . Coleção: Inverno 26 Modelo: Moletom Careca MCD Modelagem: Regular Composição: 67% algodão e 33% poliéster Tecido: Moletom Wave felpado 280 g Gola: Ribana Estampa: MCD frontal Técnica: Silk zero toque Cores: Preto, Amarelo Ampulheta .</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>379.00 BRL</g:price>
       <g:sale_price>148.90 BRL</g:sale_price>
@@ -109540,7 +109540,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1614199924</g:id>
@@ -109562,7 +109562,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1614199942</g:id>
@@ -109584,7 +109584,7 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1614199958</g:id>
@@ -109606,14 +109606,14 @@
       <g:product_type>Shop &gt; Blusas &gt; Moletons</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Blusas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1618355899</g:id>
       <g:title>Meia Mcd Classic Invisivel Branco (39/43 / Branco)</g:title>
       <g:description>Ref.: 11116603-BBB LINHA CLASSICS Produtos clássicos e contemporâneos. São peças minimalistas onde exploramos apenas o logo como assinaturas. Disponíveis em mais opções de cores; são produtos coringas na coleção. Especificações do produto: · Modelagem invisível. · Meia com elastano. · Detalhe espada MCD. Composição: 85% algodão; 11% poliamida; 2%elastano; 2% elastodieno. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>34</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>33</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>49.00 BRL</g:price>
       
@@ -110185,7 +110185,7 @@
       <g:title>Walk Denim Slim Fit Preto (46 / Preto)</g:title>
       <g:description>Ref.: 12723401-PPP Bermuda MCD Walk Denim Slim Fit Coleção Verão 26/27 Jeans preto amaciado, modelagem slim fit e elastano. Cinco bolsos, cós com passantes, botão MCD, zíper metálico e rebites personalizados. Composição: 79% algodão, 19% poliéster e 2% elastano. Tamanhos: 38 ao 48. Medidas dos detalhes: cós de 4,5 cm e barra de 2 cm. Ref.: 1272.3401.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>329.00 BRL</g:price>
       <g:sale_price>230.30 BRL</g:sale_price>
@@ -110713,7 +110713,7 @@
       <g:title>Gorro Marinheiro More Core Preto (U / Preto)</g:title>
       <g:description>Ref.: 12515404-PPP Especificações do produto: · Linha Logomania. · Modelagem Tradicional. · Etiqueta more core horizontal bordada. · Tag personalizado MCD. Composição: 100% Acrilico. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>28</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>27</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>169.00 BRL</g:price>
       <g:sale_price>67.90 BRL</g:sale_price>
@@ -111087,7 +111087,7 @@
       <g:title>T-Shirt Box Fit Timeless Off White (P / Off White)</g:title>
       <g:description>Ref.: 12612615-OFW Especificações do produto: · Linha Camadas do Tempo. · Modelagem Box Fit Cut. · Estampa frontal more core division. · Reforço de gola. · Etiqueta caveira + core is about localizada abaixo da gola costas. · Tag personalizada MCD. Composição: 100% algodão. WINTER 26 [ TEMPUS | CAMADAS DO TEMPO ] MCD. Uma leitura visual sobre como passado e presente se sobrepõem. Símbolos clássicos colidem, revelando que o tempo não é linear. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>299.00 BRL</g:price>
       <g:sale_price>133.90 BRL</g:sale_price>
@@ -111637,7 +111637,7 @@
       <g:title>Short Elastico Chronus Preto (M / Preto)</g:title>
       <g:description>Ref.: 12616003-PPP Especificações do produto: · Linha Chronus. · Modelagem short elástico. · Cadarço ajustador. · Estampa full print Chronus. · Bolso traseiro com fechamento em velcro. · Ilhós embutido no bolso. · Bolso forrado. · Etiqueta More Core vertical embutida no bolso. · Cós com elástico. · Bolso faca. · Tag personalizado MCD. Composição: 90% Poliéster e 10% Elastano. WINTER 26 [ TEMPUS | CHRONUS ] MCD. “Chronus o dono do tempo.” Inspirada na figura mitológica do deus do tempo, a linha traduz a força invisível que rege tudo. Simbologias e traços realistas reforçam a ideia de que ninguém escapa do Chronus. ,</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>349.00 BRL</g:price>
       <g:sale_price>179.90 BRL</g:sale_price>
@@ -111680,8 +111680,8 @@
       <g:id>1621586174</g:id>
       <g:title>Short Elastico Chronus Preto (GG / Preto)</g:title>
       <g:description>Ref.: 12616003-PPP Especificações do produto: · Linha Chronus. · Modelagem short elástico. · Cadarço ajustador. · Estampa full print Chronus. · Bolso traseiro com fechamento em velcro. · Ilhós embutido no bolso. · Bolso forrado. · Etiqueta More Core vertical embutida no bolso. · Cós com elástico. · Bolso faca. · Tag personalizado MCD. Composição: 90% Poliéster e 10% Elastano. WINTER 26 [ TEMPUS | CHRONUS ] MCD. “Chronus o dono do tempo.” Inspirada na figura mitológica do deus do tempo, a linha traduz a força invisível que rege tudo. Simbologias e traços realistas reforçam a ideia de que ninguém escapa do Chronus. ,</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>349.00 BRL</g:price>
       <g:sale_price>179.90 BRL</g:sale_price>
@@ -111967,7 +111967,7 @@
       <g:title>Short Elastico Pipas Terracota (G / Terracota)</g:title>
       <g:description>Ref.: 12616001-TRC Especificações do produto: · Linha Logomania. · Modelagem short elástico. · Cadarço ajustador. · Estampa full print pipa MCD. · Bolso traseiro com fechamento em velcro. · Ilhós embutido no bolso. · Etiqueta More Core vertical embutida no bolso. · Cós com elástico. · Bolso forrado. · Bolso faca. · Etiqueta emborrachada pipa barra frontal. · Tag personalizado MCD. Composição: 90% Poliéster e 10% Elastano. WINTER 26 [ TEMPUS | LOGOMANIA ] MCD. MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e designs inspirados em momentos atuais. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>349.00 BRL</g:price>
       <g:sale_price>179.90 BRL</g:sale_price>
@@ -111989,7 +111989,7 @@
       <g:title>Short Elastico Pipas Terracota (GG / Terracota)</g:title>
       <g:description>Ref.: 12616001-TRC Especificações do produto: · Linha Logomania. · Modelagem short elástico. · Cadarço ajustador. · Estampa full print pipa MCD. · Bolso traseiro com fechamento em velcro. · Ilhós embutido no bolso. · Etiqueta More Core vertical embutida no bolso. · Cós com elástico. · Bolso forrado. · Bolso faca. · Etiqueta emborrachada pipa barra frontal. · Tag personalizado MCD. Composição: 90% Poliéster e 10% Elastano. WINTER 26 [ TEMPUS | LOGOMANIA ] MCD. MCD em primeiro plano, essa linha trabalha todas as versões de logos, tipografias e designs inspirados em momentos atuais. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>349.00 BRL</g:price>
       <g:sale_price>179.90 BRL</g:sale_price>
@@ -112208,8 +112208,8 @@
       <g:id>1621586937</g:id>
       <g:title>Walk Chino Classic Areia Catedral (44 / Areia Catedral)</g:title>
       <g:description>Ref.: 12614205-ARC Walk Chino Classic MCD Da coleção Inverno 26 , a Walk Chino Classic MCD é confeccionada em 100% algodão , com tecido Oxford e modelagem Chino. O processo de lavanderia amaciado complementa o acabamento da peça. O modelo possui bolsos faca frontais, bolsos traseiros embutidos, passantes duplos e fechamento por botão personalizado e zíper metálico. Os detalhes incluem rebite caveira, etiqueta MCD traseira e identificações More Core Division . Coleção: Inverno 26 Modelo: Walk Chino Classic Modelagem: Chino Composição: 100% algodão Tecido: Oxford Cataguases Lavanderia: Amaciado Bolsos: Faca frontais e traseiros embutidos Fechamento: Botão More Core Division zíper metálico</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>399.00 BRL</g:price>
       <g:sale_price>213.90 BRL</g:sale_price>
@@ -112583,7 +112583,7 @@
       <g:title>T-Shirt Oversized Caveira Arame Marrom Ruina (G1 / Marrom Ruina)</g:title>
       <g:description>Ref.: 12622835X-MRU LINHA FÚRIA A Linha Fúria traz a percepção de uma civilização que sobreviveria a uma devastação e tenta se reestruturar em novas adversidades. Especificações do produto: · Modelagem Regular. · Estampa logo no peito lateral. · Estampa caveira grande nas costas. · Etiqueta bandeira vertical embutida na lateral. · Tag personalizado MCD. · Reforço de gola. Composição: 100% algodão. SUMMER 25/26 [ COLAPSO | FÚRIA ] MCD.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>19</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>17</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>219.00 BRL</g:price>
       <g:sale_price>65.00 BRL</g:sale_price>
@@ -114122,8 +114122,8 @@
       <g:id>1622448557</g:id>
       <g:title>Walk Denim Loose Fit Varejo Indigo (48 / Indigo)</g:title>
       <g:description>Ref.: 12623451V-III Bermuda MCD Walk Denim Loose Fit Coleção Verão 25/26 Jeans com modelagem ampla e acabamento puído. Fechamento por botão e zíper, passantes, bolsos frontais, bolso relógio e traseiros. Aplicação bordada e etiqueta de couro MCD. Cor: índigo. Tamanhos: 38 ao 48. Medidas dos detalhes: cós de 4,5 cm; barra de 2 cm. Ref.: 1262.3451V.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>469.00 BRL</g:price>
       <g:sale_price>186.90 BRL</g:sale_price>
@@ -114519,7 +114519,7 @@
       <g:title>Meia Mcd Classic Invisivel Preto (39/43 / Preto)</g:title>
       <g:description>Ref.: 11116603-PPP LINHA CLASSICS Produtos clássicos e contemporâneos. São peças minimalistas onde exploramos apenas o logo como assinaturas. Disponíveis em mais opções de cores; são produtos coringas na coleção. Especificações do produto: · Modelagem invisível. · Meia com elastano. · Detalhe espada MCD. Composição: 85% algodão; 11% poliamida; 2%elastano; 2% elastodieno. .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>24</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>23</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>49.00 BRL</g:price>
       
@@ -114936,8 +114936,8 @@
       <g:id>1622767986</g:id>
       <g:title>T-Shirt Regular Classic Mcd Centro Bege Poeira (P / Bege Poeira)</g:title>
       <g:description>Ref.: 11112804-BGP LINHA CLASSICS Produtos clássicos e contemporâneos. São peças minimalistas onde exploramos apenas o logo como assinaturas. Disponíveis em mais opções de cores; são produtos coringas na coleção.. . Especificações do produto: · Modelagem Regular. · Meia malha penteada. · Silk MCD no peito. Composição: 100% algodão</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>139.00 BRL</g:price>
       <g:sale_price>51.90 BRL</g:sale_price>
@@ -114952,7 +114952,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1622767996</g:id>
@@ -114974,7 +114974,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1622768016</g:id>
@@ -114996,7 +114996,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1622768037</g:id>
@@ -115018,7 +115018,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1622789731</g:id>
@@ -115047,7 +115047,7 @@
       <g:title>Calça Chino Mcd Verde Alvorada (38 / Verde Alvorada)</g:title>
       <g:description>Ref.: 11114608-VDD Especificações do produto: · Calça com modelagem Chino. . · Sarja 90Z. · Bolsos embutidos. · Fechamento em zíper e botão com passantes para cintos. Composição: LINHA CLASSICS Produtos clássicos e contemporâneos. São peças minimalistas onde exploramos apenas o logo como assinaturas. Disponíveis em mais opções de cores; são produtos coringas na coleção.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>459.00 BRL</g:price>
       <g:sale_price>149.90 BRL</g:sale_price>
@@ -115332,8 +115332,8 @@
       <g:id>1622792700</g:id>
       <g:title>T-Shirt Especial More Core Marrom Ruina (M / Marrom Ruina)</g:title>
       <g:description>Ref.: 12622017-MRU Especificações do produto: · Linha Atemporal. · Modelagem regular. · Reforço de gola. · Etiqueta frontal emborrachada no centro. · Etiqueta &quot;Core is About&quot; + caveira abaixo da gola. · Tag personalizado MCD. Composição: 100% Algodão.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       <g:sale_price>89.00 BRL</g:sale_price>
@@ -115355,7 +115355,7 @@
       <g:title>T-Shirt Especial More Core Marrom Ruina (G / Marrom Ruina)</g:title>
       <g:description>Ref.: 12622017-MRU Especificações do produto: · Linha Atemporal. · Modelagem regular. · Reforço de gola. · Etiqueta frontal emborrachada no centro. · Etiqueta &quot;Core is About&quot; + caveira abaixo da gola. · Tag personalizado MCD. Composição: 100% Algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>10</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>9</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       <g:sale_price>89.00 BRL</g:sale_price>
@@ -115377,7 +115377,7 @@
       <g:title>T-Shirt Especial More Core Marrom Ruina (GG / Marrom Ruina)</g:title>
       <g:description>Ref.: 12622017-MRU Especificações do produto: · Linha Atemporal. · Modelagem regular. · Reforço de gola. · Etiqueta frontal emborrachada no centro. · Etiqueta &quot;Core is About&quot; + caveira abaixo da gola. · Tag personalizado MCD. Composição: 100% Algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       <g:sale_price>89.00 BRL</g:sale_price>
@@ -115398,8 +115398,8 @@
       <g:id>1622795092</g:id>
       <g:title>T-Shirt More Core Division Lateral Terracota (P / Terracota)</g:title>
       <g:description>Ref.: 12622824-TRC Especificações do produto: · Linha Atemporal. · Modelagem regular. · Estampa frontal More Core Division no peito lateral. · Reforço de gola. · Etiqueta bandeira vertical embutida na lateral. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 25/26 [ COLAPSO | ATEMPORAL ] MCD. Linha que não é afetada ao passar do tempo, sempre se mantendo atual.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>149.00 BRL</g:price>
       <g:sale_price>54.90 BRL</g:sale_price>
@@ -115414,7 +115414,7 @@
       <g:product_type>Shop &gt; Camisetas &gt;  Especiais</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1622795103</g:id>
@@ -115436,7 +115436,7 @@
       <g:product_type>Shop &gt; Camisetas &gt;  Especiais</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1622795111</g:id>
@@ -115458,7 +115458,7 @@
       <g:product_type>Shop &gt; Camisetas &gt;  Especiais</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1622795117</g:id>
@@ -115480,7 +115480,7 @@
       <g:product_type>Shop &gt; Camisetas &gt;  Especiais</g:product_type>
       <g:custom_label_0>Black Friday</g:custom_label_0>
       <g:custom_label_1>Camisetas</g:custom_label_1>
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1622795495</g:id>
@@ -116257,7 +116257,7 @@
       <g:title>T-Shirt Especial Rosas Lb Branco (M / Branco)</g:title>
       <g:description>Ref.: 12722025-BBB Camiseta Masculina MCD T-Shirt Rosas Coleção Verão 26/27 Meia malha 100% algodão, modelagem regular e estampa de rosas pretas por toda a peça. Gola preta reforçada em ribana 2x1 e etiqueta MCD nas costas. Cor: branco. Tamanhos: P, M, G e GG. Gola e bainhas das mangas e barra: 3 cm. Ref.: 1272.2025.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>259.00 BRL</g:price>
       <g:sale_price>164.90 BRL</g:sale_price>
@@ -116323,7 +116323,7 @@
       <g:title>Cali More Core Cano Alto Preto (39/43 / Preto)</g:title>
       <g:description>Ref.: 12626608-PPP NCM alterado conforme A.R. número 1128</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>13</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>12</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>59.00 BRL</g:price>
       <g:sale_price>23.90 BRL</g:sale_price>
@@ -117268,8 +117268,8 @@
       <g:id>1628206382</g:id>
       <g:title>T-Shirt Recorte Otra Vida Azul Nublado (P / Azul Nublado)</g:title>
       <g:description>Ref.: 12722017-AZN Linha exclusiva MCD X OTRAVIDA Acima de 600,00 reais em compra ganhe uma tote bag Exclusiva da collab Modelagem regular, com caimento tradicional Bordado OTRAVIDA aplicado na lateral do peito Reforço interno na gola para maior resistência e durabilidade Etiqueta exclusiva MCD X OTRAVIDA aplicada acima da barra costas Etiqueta MCD aplicada na parte interna da gola costas Acompanha adesivos exclusivos da colaboração, inseridos na tag Tag personalizada MCD X OTRAVIDA Composição 100% Algodão LINHA EXTRA MCD X OTRAVIDA / SUMMER 26/27 A OTRAVIDA nasceu da resistência, construída por uma geração que transformou estilo em identidade e cultura em legado. Mais do que uma marca, carrega a essência das ruas, da autenticidade e da atitude de quem nunca deixou sua história desaparecer. Dessa trajetória nasce a colaboração MCD X OTRAVIDA , unindo duas marcas com raízes na cultura urbana e uma visão em comum: fortalecer a originalidade, a atitude e a expressão de uma cena que resiste às mudanças do tempo. Mais do que uma fusão de estilos, essa parceria conecta gerações e celebra a força de duas identidades que compartilham os mesmos valores. Porque quando duas marcas carregam a mesma verdade, elas não apenas criam produtos — elas criam história.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>299.00 BRL</g:price>
       
@@ -117284,7 +117284,7 @@
       <g:product_type>Shop &gt; Camisetas &gt;  Especiais</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1628206391</g:id>
@@ -117306,7 +117306,7 @@
       <g:product_type>Shop &gt; Camisetas &gt;  Especiais</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1628206397</g:id>
@@ -117328,7 +117328,7 @@
       <g:product_type>Shop &gt; Camisetas &gt;  Especiais</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1628206407</g:id>
@@ -117350,7 +117350,7 @@
       <g:product_type>Shop &gt; Camisetas &gt;  Especiais</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1628217809</g:id>
@@ -119931,7 +119931,7 @@
       <g:title>T-Shirt Regular Aviamentação Perros Preto (G1 / Preto)</g:title>
       <g:description>Ref.: 12723006X-PPP Linha exclusiva MCD X OTRAVIDA Acima de R$ 600,00 em compras, ganhe uma tote bag exclusiva da collab. Especificações do produto Modelagem oversized Reforço interno na gola para maior resistência e durabilidade Etiqueta exclusiva MCD X OTRAVIDA aplicada acima da barra das costas Estampa frontal MCD X OTRAVIDA Chingnon Perro; Acompanha adesivos exclusivos da colaboração, inseridos na tag Tag personalizada MCD X OTRAVIDA Composição: 100% algodão A OTRAVIDA nasceu da resistência, construída por uma geração que transformou estilo em identidade e cultura em legado. Mais do que uma marca, carrega a essência das ruas, da autenticidade e da atitude de quem nunca deixou sua história desaparecer. Dessa trajetória nasce a colaboração MCD X OTRAVIDA , unindo duas marcas com raízes na cultura urbana e uma visão em comum: fortalecer a originalidade, a atitude e a expressão de uma cena que resiste às mudanças do tempo. Mais do que uma fusão de estilos, essa parceria conecta gerações e celebra a força de duas identidades que compartilham os mesmos valores. Porque quando duas marcas carregam a mesma verdade, elas não apenas criam produtos — elas criam história.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>169.00 BRL</g:price>
       
@@ -121647,7 +121647,7 @@
       <g:title>Kit T-Shirt Regular Classic Pipa Branco/ Verde F (P / Branco/ Verde F)</g:title>
       <g:description>Ref.: 11112802V-BB4 Especificações do produto: · Kit com duas camisetas. · Linha Carry Over. · Modelagem regular. · Etiqueta More Core vertical embutida na lateral. · Estampa espada no peito lateral. · Acompanha Zip Lock MCD 30 Anos. · Tag personalizado MCD. Composição: 100% Algodão. Summer 25_26 / Linha Carry Over .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>229.00 BRL</g:price>
       <g:sale_price>117.90 BRL</g:sale_price>
@@ -121669,7 +121669,7 @@
       <g:title>Kit T-Shirt Regular Classic Pipa Branco/ Verde F (M / Branco/ Verde F)</g:title>
       <g:description>Ref.: 11112802V-BB4 Especificações do produto: · Kit com duas camisetas. · Linha Carry Over. · Modelagem regular. · Etiqueta More Core vertical embutida na lateral. · Estampa espada no peito lateral. · Acompanha Zip Lock MCD 30 Anos. · Tag personalizado MCD. Composição: 100% Algodão. Summer 25_26 / Linha Carry Over .</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>229.00 BRL</g:price>
       <g:sale_price>117.90 BRL</g:sale_price>
@@ -122064,8 +122064,8 @@
       <g:id>1642111118</g:id>
       <g:title>Kit T-Shirt Reg Class Mcd Central Branco/Amarelo (GG / Branco/Amarelo)</g:title>
       <g:description>Ref.: 11112801V-BAM Especificações do produto: · Kit com duas camisetas. · Linha Carry Over. · Modelagem regular. · Etiqueta More Core vertical embutida na lateral. · Estampa MCD no peito lateral. · Acompanha Zip Lock MCD 30 Anos. · Tag personalizado MCD. Composição: 100% Algodão. Summer 25_26 / Linha Carry Over</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>229.00 BRL</g:price>
       <g:sale_price>118.90 BRL</g:sale_price>
