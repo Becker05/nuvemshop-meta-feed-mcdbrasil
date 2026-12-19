@@ -574,7 +574,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Sunga</g:product_type>
       
       
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1558208726</g:id>
@@ -596,7 +596,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Sunga</g:product_type>
       
       
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1558208738</g:id>
@@ -618,14 +618,14 @@
       <g:product_type>Shop &gt; Bermudas &gt; Sunga</g:product_type>
       
       
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1558208745</g:id>
       <g:title>Kit 2 Cuecas Boxer Mcd Preto (GG / Preto)</g:title>
       <g:description>Ref.: 11115302-PPP Troca e Devolução de peça íntima: O Código de Defesa do Consumidor - PROCOM não prevê a possibilidade de troca das peças de roupa íntima. A razão da negativa da troca ocorre por uma questão de higiene e saúde, por isso também não é permitido experimentar a roupa íntima antes da compra. Portanto não realizamos a troca de cuecas. Especificações do produto: · Elástico microfibra. · Toque acetinado, leve e macio. Composição: 96% algodão, 4% elastano.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>119.00 BRL</g:price>
       
@@ -640,7 +640,7 @@
       <g:product_type>Shop &gt; Bermudas &gt; Sunga</g:product_type>
       
       
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1558209032</g:id>
@@ -955,7 +955,7 @@
       <g:title>T-Shirt Regular Cristo Preto (P / Preto)</g:title>
       <g:description>Ref.: 12622828-PPP Especificações do produto: · Linha Monumentos. · Modelagem regular. · Estampa frontal Cristo MCD. · Etiqueta bandeira More Core embutida na vertical. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 25/26 [ COLAPSO | MONUMENTOS ] MCD. A Linha Monumentos traz locais turísticos de conhecimento mundial devastados no pós-apocalipse.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>179.00 BRL</g:price>
       <g:sale_price>80.90 BRL</g:sale_price>
@@ -4189,7 +4189,7 @@
       <g:title>T-Shirt Regular Anjo Baralho Cinza Stone (P / Cinza Stone)</g:title>
       <g:description>Ref.: 12412839-CZS MCD winter [OUTSIDE] 24 | LINHA MCD AS RELIGION. Presentes na identidade da MCD desde o começo, as imagens sacras carregam a identidade da marca. Essa linha traz a MCD como símbolo de adoração de forma artística, livre e atual, unindo símbolos sagrados à estética MCD. Especificações do produto: · Modelagem regular. · Estampa frontal. · Malha penteada. Composição: 100% algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>2</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>189.00 BRL</g:price>
       <g:sale_price>85.90 BRL</g:sale_price>
@@ -6388,8 +6388,8 @@
       <g:id>1563942102</g:id>
       <g:title>T-Shirt Regular M/C Luis Xiv De França Branco (P / Branco)</g:title>
       <g:description>Ref.: 12612820-BBB Linha Time Kill All Kings. Especificações do produto: · Modelagem regular. · Estampa frente Luis XIV de França. · Bandeira vertical embutida. · Reforço de gola. · Tag personalizado MCD. Composição: 100% Algodão. WINTER 26 [ TEMPUS | TIME KILL ALL KINGS ] MCD. Nada resiste ao tempo. Nem reis, nem impérios. Uma linha que traz a mensagem crua de que o poder é passageiro, mesmo que pareça eterno.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>169.00 BRL</g:price>
       <g:sale_price>76.90 BRL</g:sale_price>
@@ -6404,7 +6404,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       
       
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1563942137</g:id>
@@ -6426,7 +6426,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       
       
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1563942162</g:id>
@@ -6448,7 +6448,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       
       
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1563942170</g:id>
@@ -6470,7 +6470,7 @@
       <g:product_type>Shop &gt; Camisetas &gt; T-Shirts</g:product_type>
       
       
-      <g:custom_label_2>grade_quebrada</g:custom_label_2>
+      <g:custom_label_2>sem_estoque</g:custom_label_2>
     </item>
     <item>
       <g:id>1563956734</g:id>
@@ -11515,7 +11515,7 @@
       <g:title>T-Shirt Regular Core Is The Law Preto (P / Preto)</g:title>
       <g:description>Ref.: 12623003-PPP Especificações do produto: · Linha Black A.I. · Modelagem regular. · Estampa frontal MCD na lateral. · Reforço de gola. · Etiqueta MCD + Caveira aplicada acima da barra costas. · Estampa grande MCD Black A.I Core is the law nas costas. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26 [ COLAPSO | BLACK A.I ] MCD. A Linha Black A.I explorou o uso da ferramenta de inteligência artificial no desenvolvimento das artes.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>3</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>199.00 BRL</g:price>
       <g:sale_price>89.90 BRL</g:sale_price>
@@ -16816,8 +16816,8 @@
       <g:id>1564312232</g:id>
       <g:title>Walk Denim Loose Fit Oversized Varejo Indigo (50 / Indigo)</g:title>
       <g:description>Ref.: 12623451VX-III p&gt; Especificações do produto: · Modelagem loose fit over. · Bolso Relógio rebatido. · Bolso traseiro. · Etiqueta de couro MCD aplicada no Cós. · Botão Flexivel · Rebite chupeta invertido + Rebite caveira. · Etiqueta retangular MCD na parte de trás. · Passantes + Fechamento em zíper. · Tag personalizado MCD. Composição: Composição 98% Algodão 2% Elastano.</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>459.00 BRL</g:price>
       <g:sale_price>206.90 BRL</g:sale_price>
@@ -33273,7 +33273,7 @@
       <g:title>Calça Overloose Alfaiataria Bege Poeira (48 / Bege Poeira)</g:title>
       <g:description>Ref.: 12614602-BGP Especificações do produto: · Modelagem chino jorts. · Bolsos faca nas laterais. · Botão personalizado MCD. · Etiqueta retangular aplicada na parte de trás. · Passantes. · Recortes como alfaiataria. · Bolsos traseiros. · Tag personalizado MCD. Composição: 100% Algodão.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>6</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>499.00 BRL</g:price>
       <g:sale_price>224.90 BRL</g:sale_price>
@@ -40467,7 +40467,7 @@
       <g:title>Camiseta Regular Costas La Rosa Negra Preto (G / Preto)</g:title>
       <g:description>Ref.: 12722833-PPP Linha La rosa negra. A rosa negra carrega profundo significado ligado ao renascimento e resiliência, na esperança de que algo novo e mais forte ressurgir. na tatuagem e na arte popular mexicana pode simbolizar a superação de grandes adversidades mostrando a força de quem sobreviveu a momentos difíceis. também pode ser encontrada em celebrações religiosas modernas, como o dia de los muertos. Especificações do produto: · Modelagem regular. · Estampa frontal arabesco MCD. · Reforço de gola. · Etiqueta more core embutida na lateral. · Estampa la rosa more core division costas. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDA| LA ROSA NEGRA MCD|.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>18</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>17</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>179.00 BRL</g:price>
       
@@ -43569,7 +43569,7 @@
       <g:title>T-Shirt Especial Mj Espinhos Branco (G / Branco)</g:title>
       <g:description>Ref.: 12722002-BBB Linha La rosa negro. A rosa negra carrega profundo significado ligado ao renascimento e resiliência, na esperança de que algo novo e mais forte ressurgir. na tatuagem e na arte popular mexicana pode simbolizar a superação de grandes adversidades mostrando a força de quem sobreviveu a momentos difíceis. também pode ser encontrada em celebrações religiosas modernas, como o dia de los muertos. Especificações do produto: · Modelagem regular. · Estampa frontal more core division. · Reforço de gola. · Etiqueta dupla MCD acima da barra costas. · Estampa more core division de ombro a ombro. · Manga japonesa. · Tag personalizado MCD. Composição: 100% Algodão. SUMMER 26/27 / FIDELIDA| LA ROSA NEGRA MCD|.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>11</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>10</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>239.00 BRL</g:price>
       
@@ -44361,7 +44361,7 @@
       <g:title>Polo Texture Paprica (G / Paprica)</g:title>
       <g:description>Ref.: 12722403-PPC Linha Atemporal. Peças que resistem às tendências. Essenciais e criadas para atravessar estações sem perder relevância. O simples que perpetua. Atemporal é a essência da MCD. Especificações do produto: · Modelagem regular. · Etiqueta PU termocolante no peito lateral. · Reforço de gola. · Botões abaixo da gola personalizado. · Tag personalizado MCD. Composição: 50% Algodão 50% Poliéster. SUMMER 26/27 / FIDELIDA| ATEMPORAL MCD|.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>5</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>4</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>359.00 BRL</g:price>
       
@@ -47016,14 +47016,14 @@
       <g:product_type>Outlet - Até 55% off em mais de 850 peças &gt; Camisetas &gt; Boxfit</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1584822468</g:id>
       <g:title>T-Shirt Box Fit Chronus Preto (M / Preto)</g:title>
       <g:description>Ref.: 12612612-PPP 3</g:description>
-      <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>1</g:quantity_to_sell_on_facebook>
+      <g:availability>out of stock</g:availability>
+      <g:quantity_to_sell_on_facebook>0</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>299.00 BRL</g:price>
       <g:sale_price>134.90 BRL</g:sale_price>
@@ -47038,7 +47038,7 @@
       <g:product_type>Outlet - Até 55% off em mais de 850 peças &gt; Camisetas &gt; Boxfit</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1584822485</g:id>
@@ -47060,7 +47060,7 @@
       <g:product_type>Outlet - Até 55% off em mais de 850 peças &gt; Camisetas &gt; Boxfit</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1584822507</g:id>
@@ -47082,7 +47082,7 @@
       <g:product_type>Outlet - Até 55% off em mais de 850 peças &gt; Camisetas &gt; Boxfit</g:product_type>
       
       
-      <g:custom_label_2>grade_ok</g:custom_label_2>
+      <g:custom_label_2>grade_quebrada</g:custom_label_2>
     </item>
     <item>
       <g:id>1587501950</g:id>
@@ -52501,7 +52501,7 @@
       <g:title>Dad Hat Mcd Flexfit Black (Preto) (U / Black (Preto))</g:title>
       <g:description>Ref.: 12626504-BLK Especificações do produto: · Modelagem aba curva. · Bordado frontal espada. · Viseira em tecido. · Ilhós bordado. · Fita interna personalizada. · Fecho com fivela ajustadora. · Bordado MCD na parte de trás. · Etiqueta MCD aplicada no fechamento. · Tag personalizado MCD. Composição: Sarja acrílica 100% Poliéster.</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>85</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>84</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>249.00 BRL</g:price>
       
@@ -66097,7 +66097,7 @@
       <g:title>Regata Regular Caligrafiti Bordado Marrom Expresso (G / Marrom Expresso)</g:title>
       <g:description>Ref.: 12722906-MRX NCM alterado conforme A.R. número 7892-Cores inativadas dia 24/03/26 após reunião de preço</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>9</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>8</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>159.00 BRL</g:price>
       
@@ -68055,7 +68055,7 @@
       <g:title>Regata Regular Caligrafiti Cursivo Bege Nevoeiro (G / Bege Nevoeiro)</g:title>
       <g:description>Ref.: 12722908-BGN ```html MCD | COLEÇÃO VERÃO 26/27 REGATA BÁSICA CALIGRAFITI CURSIVO – REF. 1272.2908 Regata masculina MCD, modelagem básica, confeccionada em meia malha 100% algodão. Possui estampa frontal e lettering exclusivo Caligrafiti Cursivo nas costas. DETALHES: Composição: 100% algodão Tecido: meia malha 30/1 penteada Gola em ribana 2x1 Decote e cavas com acabamento em galão Estampa frontal MCD Estampa traseira Caligrafiti Cursivo Etiqueta lateral MCD embutida Acabamento interno em overloque MEDIDAS: Acabamento do decote e cavas: 1,4 cm Estampa frontal: 8 cm de largura Estampa traseira: 51 cm de altura Barra: 2,5 cm Posicionamento da estampa traseira: 5,5 cm abaixo da gola CORES: Bege Nevoeiro, Branco, Preto, Marrom Expresso e Verde</g:description>
       <g:availability>in stock</g:availability>
-      <g:quantity_to_sell_on_facebook>18</g:quantity_to_sell_on_facebook>
+      <g:quantity_to_sell_on_facebook>17</g:quantity_to_sell_on_facebook>
       <g:condition>new</g:condition>
       <g:price>149.00 BRL</g:price>
       
