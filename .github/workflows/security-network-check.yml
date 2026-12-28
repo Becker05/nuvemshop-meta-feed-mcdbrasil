@@ -1,0 +1,38 @@
+name: Verify API network access
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check outbound network and products access without changing the feed
+        env:
+          NUVEMSHOP_STORE_ID: ${{ secrets.NUVEMSHOP_STORE_ID }}
+          NUVEMSHOP_ACCESS_TOKEN: ${{ secrets.NUVEMSHOP_ACCESS_TOKEN }}
+          NUVEMSHOP_USER_AGENT: ${{ secrets.NUVEMSHOP_USER_AGENT }}
+        run: |
+          node --input-type=module <<'NODE'
+          const get = (url, options = {}) => fetch(url, { ...options, signal: AbortSignal.timeout(20000) });
+          try {
+            const r = await get('https://ipinfo.io/json');
+            if (r.ok) {
+              const n = await r.json();
+              console.log(JSON.stringify({ network: { ip: n.ip, org: n.org, country: n.country } }));
+            } else console.log(JSON.stringify({ networkLookupStatus: r.status }));
+          } catch { console.log('Network metadata lookup unavailable'); }
+          const { NUVEMSHOP_STORE_ID: id, NUVEMSHOP_ACCESS_TOKEN: token, NUVEMSHOP_USER_AGENT: ua } = process.env;
+          if (!id || !token || !ua) throw new Error('Required repository secrets are missing');
+          const r = await get('https://api.nuvemshop.com.br/v1/' + encodeURIComponent(id) + '/products?per_page=1&page=1', {
+            headers: { Authentication: 'bearer ' + token, 'User-Agent': ua, Accept: 'application/json' }
+          });
+          console.log(JSON.stringify({
+            productsHttpStatus: r.status,
+            allowlist: r.headers.get('x-ip-allowlist'),
+            clientIp: r.headers.get('x-ip-allowlist-client-ip')
+          }));
+          await r.arrayBuffer();
+          if (!r.ok) process.exitCode = 1;
+          NODE
